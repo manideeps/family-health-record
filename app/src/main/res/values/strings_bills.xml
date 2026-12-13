@@ -1,0 +1,45 @@
+<resources>
+    <!-- Bills strings (slice 6). -->
+    <string name="bills_title">Bills &amp; claims</string>
+    <string name="bills_subtitle">Track spend and insurance claim status</string>
+    <string name="bills_empty">No bills saved. Capture a bill and confirm it to keep expenses and claim status together.</string>
+
+    <!-- Spend summary -->
+    <string name="bills_spend_title">Spend by year</string>
+    <string name="bills_spend_note">Totals use confirmed bill amounts only. Claim status is household tracking, not an insurer submission.</string>
+    <string name="bills_total_line">Total · %1$s %2$s</string>
+    <string name="bills_category_line">%1$s · %2$s %3$s</string>
+    <string name="bills_list_header">Bills (%1$d)</string>
+
+    <!-- Bill rows -->
+    <string name="bills_facility_line">Facility · %1$s</string>
+    <string name="bills_needs_review">Review this bill before updating claim status.</string>
+    <string name="bills_map_facility">Map facility</string>
+    <string name="bills_update_claim">Update claim status</string>
+
+    <!-- Claim status: badge words (state is never colour alone) and chip labels -->
+    <string name="bills_badge_none">Claim not tracked</string>
+    <string name="bills_badge_to_claim">To claim</string>
+    <string name="bills_badge_submitted">Claim submitted</string>
+    <string name="bills_badge_settled">Claim settled</string>
+    <string name="bills_status_none">Not tracked</string>
+    <string name="bills_status_to_claim">To claim</string>
+    <string name="bills_status_submitted">Submitted</string>
+    <string name="bills_status_settled">Settled</string>
+
+    <!-- Sheets -->
+    <string name="bills_sheet_amount_date">%1$s %2$s · %3$s</string>
+    <string name="bills_claim_sheet_title">Claim status</string>
+    <string name="bills_claim_sheet_hint">Choose how you are tracking this bill with your insurer. This does not submit a claim.</string>
+    <string name="bills_facility_sheet_title">Map facility</string>
+    <string name="bills_no_facility">No facility</string>
+    <string name="bills_save">Save</string>
+    <string name="bills_saving">Saving…</string>
+    <string name="bills_cancel">Cancel</string>
+
+    <!-- Results -->
+    <string name="bills_claim_updated">Claim status updated.</string>
+    <string name="bills_claim_failed">Could not update claim status.</string>
+    <string name="bills_facility_mapped">Facility mapped.</string>
+    <string name="bills_facility_failed">Could not map facility.</string>
+</resources>

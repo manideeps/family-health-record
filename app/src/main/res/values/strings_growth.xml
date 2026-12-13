@@ -1,0 +1,102 @@
+<resources>
+    <!-- Growth strings (slice 6). -->
+    <string name="growth_title">Growth</string>
+    <string name="growth_no_person">Add a family member to track growth.</string>
+    <string name="growth_loading">Loading the WHO reference…</string>
+    <string name="growth_need_profile">Enter this person\'s date of birth and sex in People to show the matching WHO reference. Measurements can still be saved.</string>
+
+    <!-- Chart picker -->
+    <string name="growth_kind_weight">Weight</string>
+    <string name="growth_kind_length">Length / height</string>
+    <string name="growth_kind_head">Head</string>
+    <string name="growth_kind_wfl">Weight for length</string>
+    <string name="growth_kind_bmi">BMI</string>
+
+    <!-- Chart names, used in the chart description for TalkBack -->
+    <string name="growth_chart_weight">Weight for age</string>
+    <string name="growth_chart_length">Length for age</string>
+    <string name="growth_chart_height">Height for age</string>
+    <string name="growth_chart_head">Head circumference for age</string>
+    <string name="growth_chart_wfl">Weight for length</string>
+    <string name="growth_chart_wfh">Weight for height</string>
+    <string name="growth_chart_bmi">BMI for age</string>
+
+    <!-- Latest point -->
+    <string name="growth_card_default">WHO growth reference</string>
+    <string name="growth_latest_weight">%1$s kg</string>
+    <string name="growth_latest_length">%1$s cm · %2$s</string>
+    <string name="growth_latest_head">%1$s cm</string>
+    <string name="growth_latest_wfl">%1$s kg at %2$s cm</string>
+    <string name="growth_latest_bmi">%1$s BMI</string>
+    <string name="growth_word_height">height</string>
+    <string name="growth_word_length">length</string>
+    <string name="growth_percentile_line">%2$s (exact: %1$s)</string>
+    <string name="growth_band_between">%1$s–%2$s percentile</string>
+    <string name="growth_band_below">below the %1$s percentile</string>
+    <string name="growth_band_above">above the %1$s percentile</string>
+    <string name="growth_pct_3">3rd</string>
+    <string name="growth_pct_15">15th</string>
+    <string name="growth_pct_50">50th</string>
+    <string name="growth_pct_85">85th</string>
+    <string name="growth_pct_97">97th</string>
+    <string name="growth_legend">Curves: 3rd · 15th · 50th · 85th · 97th percentile</string>
+    <string name="growth_disclaimer">WHO Child Growth Standards, birth to 5 years. These are reference curves, not a diagnosis.</string>
+
+    <!-- Chart description for TalkBack -->
+    <string name="growth_desc_point_age">%1$s: %2$s at %3$s, %4$s.</string>
+    <string name="growth_desc_point_age_no_band">%1$s: %2$s at %3$s.</string>
+    <string name="growth_desc_point">%1$s: %2$s, %3$s.</string>
+    <string name="growth_desc_point_no_band">%1$s: %2$s.</string>
+    <string name="growth_desc_empty">%1$s: no measurements yet.</string>
+    <string name="growth_desc_curves">Reference curves are the 3rd, 15th, 50th, 85th and 97th percentiles.</string>
+
+    <plurals name="growth_age_years">
+        <item quantity="one">%1$d year</item>
+        <item quantity="other">%1$d years</item>
+    </plurals>
+    <plurals name="growth_age_months">
+        <item quantity="one">%1$d month</item>
+        <item quantity="other">%1$d months</item>
+    </plurals>
+    <plurals name="growth_age_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <string name="growth_age_combo">%1$s %2$s</string>
+    <string name="growth_axis_months">%1$dm</string>
+    <string name="growth_axis_cm">%1$dcm</string>
+
+    <!-- Notes under the chart -->
+    <string name="growth_posture_note">Using %1$s (%2$s).</string>
+    <string name="growth_posture_standing">standing height</string>
+    <string name="growth_posture_recumbent">recumbent length</string>
+    <string name="growth_posture_auto">auto before 24 months</string>
+    <string name="growth_posture_manual_length">manual length override</string>
+    <string name="growth_posture_manual_height">manual height override</string>
+    <string name="growth_pair_note">Add weight and length/height on the same day to plot this chart.</string>
+
+    <!-- Recent measurements -->
+    <string name="growth_recent_header">Recent measurements</string>
+    <string name="growth_recent_empty">No measurements yet. Add the values recorded at a visit.</string>
+
+    <!-- Add measurement -->
+    <string name="growth_add">Add measurement</string>
+    <string name="growth_add_type">Measurement</string>
+    <string name="growth_type_weight">Weight</string>
+    <string name="growth_type_height">Length / height</string>
+    <string name="growth_type_head">Head circumference</string>
+    <string name="growth_field_weight">Weight in kg</string>
+    <string name="growth_field_height">Length/height in cm</string>
+    <string name="growth_field_head">Head circumference in cm</string>
+    <string name="growth_field_date">Date (YYYY-MM-DD)</string>
+    <string name="growth_add_save">Save measurement</string>
+    <string name="growth_add_saving">Saving…</string>
+    <string name="growth_add_cancel">Cancel</string>
+    <string name="growth_add_need">Enter a measurement to save.</string>
+    <string name="growth_add_failed">Check the measurement and date.</string>
+    <string name="growth_error_number">Enter a numeric measurement.</string>
+    <string name="growth_error_positive">Enter a positive measurement.</string>
+    <string name="growth_error_date">Enter the date as YYYY-MM-DD.</string>
+    <string name="growth_error_future">Measurement date cannot be in the future.</string>
+    <string name="growth_error_before_birth">Measurement is before the date of birth.</string>
+</resources>

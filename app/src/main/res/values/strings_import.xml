@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bulk import of old records (spec 6.11): the Backfill button and the batch sheet. -->
+    <string name="backfill_import">Import files</string>
+    <string name="import_title">Import old records</string>
+    <plurals name="import_files_ready">
+        <item quantity="one">%d file is ready to import.</item>
+        <item quantity="other">%d files are ready to import.</item>
+    </plurals>
+    <plurals name="import_files_rejected">
+        <item quantity="one">%d file cannot be imported: it is not a PDF, JPEG or PNG, is over 30 MB, or could not be read.</item>
+        <item quantity="other">%d files cannot be imported: they are not a PDF, JPEG or PNG, are over 30 MB, or could not be read.</item>
+    </plurals>
+    <string name="import_copy_note">The files were copied to this phone. The originals stay where they are. One person, type and date apply to every file.</string>
+    <string name="import_need_type">Choose a document type.</string>
+    <string name="import_none_ready">None of the chosen files can be imported.</string>
+    <plurals name="import_save">
+        <item quantity="one">Import %d file</item>
+        <item quantity="other">Import %d files</item>
+    </plurals>
+    <string name="import_cancel">Cancel</string>
+    <string name="import_staging">Copying your files to this phone…</string>
+    <string name="import_running">Importing %1$d of %2$d…</string>
+    <string name="import_running_note">Keep the app open until this finishes.</string>
+    <string name="import_summary_title">Import finished</string>
+    <string name="import_summary">Imported %1$d · %2$d duplicates skipped · %3$d could not be read</string>
+    <string name="import_summary_drive">Files from Drive are copied into your Family Health folder.</string>
+    <string name="import_reading_queued">Queued for reading. You will review all extracted fields.</string>
+    <string name="import_reading_queued_backfill">Queued for reading on Wi-Fi while charging. You will review all extracted fields.</string>
+    <string name="import_stage_failed">The files could not be copied to this phone. Please try again.</string>
+    <string name="import_stopped">The import stopped. Files already imported are saved.</string>
+    <string name="import_resume_title">Import interrupted</string>
+    <plurals name="import_resume_message">
+        <item quantity="one">An import of %1$d file was interrupted. %2$d still to import. Files already imported are saved.</item>
+        <item quantity="other">An import of %1$d files was interrupted. %2$d still to import. Files already imported are saved.</item>
+    </plurals>
+    <string name="import_resume_continue">Continue</string>
+    <string name="import_resume_discard">Discard</string>
+    <string name="import_retry">Retry %d failed</string>
+    <string name="import_ok">OK</string>
+</resources>

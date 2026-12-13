@@ -1,0 +1,7 @@
+<resources>
+    <!-- One-time "check the weekday" card for existing weekly high-alert plans (DESIGN-V3 §6, P-5). -->
+    <string name="today_weekday_check_title">Check the day for %1$s · %2$s</string>
+    <string name="today_weekday_check_body">%1$s. Is that what the prescription says?</string>
+    <string name="today_weekday_check_ok">Yes, that\'s right</string>
+    <string name="today_weekday_check_change">Change</string>
+</resources>

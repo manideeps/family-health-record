@@ -1,0 +1,75 @@
+<resources>
+    <!-- %1$s is the amount already formatted by Formatters.amount ("1", "0.5", "12"). -->
+    <plurals name="unit_tablet">
+        <item quantity="one">%1$s\u00A0tablet</item>
+        <item quantity="other">%1$s\u00A0tablets</item>
+    </plurals>
+    <plurals name="unit_capsule">
+        <item quantity="one">%1$s\u00A0capsule</item>
+        <item quantity="other">%1$s\u00A0capsules</item>
+    </plurals>
+    <plurals name="unit_drop">
+        <item quantity="one">%1$s\u00A0drop</item>
+        <item quantity="other">%1$s\u00A0drops</item>
+    </plurals>
+    <plurals name="unit_puff">
+        <item quantity="one">%1$s\u00A0puff</item>
+        <item quantity="other">%1$s\u00A0puffs</item>
+    </plurals>
+    <plurals name="unit_sachet">
+        <item quantity="one">%1$s\u00A0sachet</item>
+        <item quantity="other">%1$s\u00A0sachets</item>
+    </plurals>
+    <plurals name="unit_dose">
+        <item quantity="one">%1$s\u00A0dose</item>
+        <item quantity="other">%1$s\u00A0doses</item>
+    </plurals>
+    <plurals name="records_documents_meta">
+        <item quantity="one">%1$d original</item>
+        <item quantity="other">%1$d originals</item>
+    </plurals>
+    <plurals name="records_inbox_attention">
+        <item quantity="one">%1$d document needs attention</item>
+        <item quantity="other">%1$d documents need attention</item>
+    </plurals>
+    <plurals name="backfill_year_only">
+        <item quantity="one">%1$d year-only record</item>
+        <item quantity="other">%1$d year-only records</item>
+    </plurals>
+    <plurals name="documents_pages">
+        <item quantity="one">%1$d page</item>
+        <item quantity="other">%1$d pages</item>
+    </plurals>
+    <plurals name="today_taken_count">
+        <item quantity="one">%1$d dose taken today</item>
+        <item quantity="other">%1$d doses taken today</item>
+    </plurals>
+    <plurals name="today_all_logged">
+        <item quantity="one">The dose today is logged</item>
+        <item quantity="other">All %1$d doses today are logged</item>
+    </plurals>
+    <plurals name="today_prepare_count">
+        <item quantity="one">%1$d item still to prepare</item>
+        <item quantity="other">%1$d items still to prepare</item>
+    </plurals>
+    <plurals name="today_days_left">
+        <item quantity="one">%1$d day left</item>
+        <item quantity="other">%1$d days left</item>
+    </plurals>
+    <plurals name="medicines_horizon_days">
+        <item quantity="one">%1$d\u00A0day</item>
+        <item quantity="other">%1$d\u00A0days</item>
+    </plurals>
+    <plurals name="medicines_horizon_weeks">
+        <item quantity="one">%1$d\u00A0week</item>
+        <item quantity="other">%1$d\u00A0weeks</item>
+    </plurals>
+    <plurals name="medicines_cadence_every_n_days">
+        <item quantity="one">Every day</item>
+        <item quantity="other">Every %1$d days</item>
+    </plurals>
+    <!-- %1$s is the dose already formatted with its unit ("2 tablets"). -->
+    <plurals name="medicines_taper_step">
+        <item quantity="one">%1$s for %2$d day</item>
+        <item quantity="other">%1$s for %2$d days</item>
+    </plurals></resources>

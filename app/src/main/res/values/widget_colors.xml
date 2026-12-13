@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Used by the widgets' loading layout only. DESIGN-V3 §3 light tokens; keep in step with WidgetTheme. -->
+    <color name="widget_background">#FFFFFF</color>
+    <color name="widget_ink_muted">#5F6B6D</color>
+</resources>

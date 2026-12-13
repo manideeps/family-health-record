@@ -1,0 +1,72 @@
+<resources>
+    <!-- Labs strings (slice 6). -->
+    <string name="labs_title">Labs</string>
+    <string name="labs_subtitle">Verified results and their original reports</string>
+    <string name="labs_empty">No verified results yet. Choose a person or confirm a lab report to see their results here.</string>
+
+    <!-- Test picker (wraps, VIS-12) -->
+    <string name="labs_rapid3">RAPID3</string>
+    <string name="labs_compare">Compare</string>
+    <string name="labs_pain">Pain</string>
+    <string name="labs_compare_hint">Choose up to three tests plus an optional pain score. Dates align; each chart keeps its own units and scale.</string>
+
+    <!-- Result flags (words, never colour alone) -->
+    <string name="labs_flag_high">High</string>
+    <string name="labs_flag_low">Low</string>
+    <string name="labs_flag_normal">Normal</string>
+    <string name="labs_flag_abnormal">Abnormal</string>
+    <string name="labs_flag_unknown">Not flagged</string>
+
+    <!-- Range bar descriptions for TalkBack: value, low, high -->
+    <string name="labs_range_above">%1$s is above the range %2$s to %3$s</string>
+    <string name="labs_range_below">%1$s is below the range %2$s to %3$s</string>
+    <string name="labs_range_within">%1$s is within the range %2$s to %3$s</string>
+
+    <!-- Result cards -->
+    <string name="labs_results_header">Results (%1$d)</string>
+    <string name="labs_not_recorded">Not recorded</string>
+    <string name="labs_printed_range">Printed range: %1$s</string>
+    <string name="labs_range_pair">%1$s–%2$s</string>
+    <string name="labs_upper_limit">Upper limit %1$s</string>
+    <string name="labs_lower_limit">Lower limit %1$s</string>
+    <string name="labs_open_original">Open original report</string>
+    <string name="labs_original_missing">The original report was deleted or is not on this phone. The results stay.</string>
+    <string name="labs_no_chart_note">Some results are listed without a chart: text values, unmapped units or incomplete dates are kept as printed.</string>
+
+    <!-- Trend charts -->
+    <string name="labs_chart_desc">%1$s, %2$s. %3$s</string>
+    <string name="labs_chart_hint">Tap a point or open a result below to view its original report.</string>
+    <string name="labs_shading_printed">Shading follows the range printed with each result.</string>
+    <string name="labs_shading_one_sided">A short range marker shows a printed upper or lower limit.</string>
+    <string name="labs_shading_none">No range is drawn when the report does not provide usable limits.</string>
+    <string name="labs_markers_note">Markers show recorded timing; they do not explain changes in results.</string>
+    <string name="labs_date_span">%1$s – %2$s</string>
+    <string name="labs_marker_line">%1$s · %2$s</string>
+    <plurals name="labs_flare_period">
+        <item quantity="one">Flare period, %1$d day</item>
+        <item quantity="other">Flare period, %1$d days</item>
+    </plurals>
+
+    <!-- Report chooser sheet -->
+    <string name="labs_choose_report">Choose a report</string>
+    <string name="labs_choose_report_hint">Several results share this point. Pick the report to open.</string>
+    <string name="labs_close">Close</string>
+
+    <!-- RAPID3 -->
+    <string name="labs_rapid3_title">RAPID3 trend</string>
+    <string name="labs_rapid3_score">%1$s / 30</string>
+    <string name="labs_rapid3_desc">RAPID3 trend. %1$s</string>
+    <string name="labs_rapid3_bands">Bands: 3 or less near remission, 6 or less low, 12 or less moderate, above 12 high. Needs the optional function score in the diary.</string>
+    <string name="labs_rapid3_entries">RAPID3 diary entries (%1$d)</string>
+    <string name="labs_rapid3_entry">RAPID3 %1$s</string>
+    <string name="labs_flare_day">Flare day</string>
+    <string name="labs_flare_note">Flare periods come from diary entries you marked as flare days.</string>
+    <string name="labs_medication_markers_note">Medication markers come from plans you started, changed or stopped.</string>
+
+    <!-- Medication timeline -->
+    <string name="labs_med_title">Medication timeline</string>
+    <string name="labs_med_hint">Bars show dose periods from plans you added or confirmed.</string>
+    <string name="labs_med_desc">Medication timeline. %1$s</string>
+    <string name="labs_med_segment_what">%1$s · %2$s</string>
+    <string name="labs_med_segment_desc">%1$s, %2$s, %3$s</string>
+</resources>

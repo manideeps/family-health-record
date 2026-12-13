@@ -1,0 +1,20 @@
+{
+  "version": "1",
+  "label": "Needs monitoring reference",
+  "entries": [
+    {
+      "saltTokens": ["methotrexate", "mtx"],
+      "tests": [
+        { "labTestCode": "CBC", "displayName": "CBC", "defaultEveryDays": 90 },
+        { "labTestCode": "LFT", "displayName": "LFT", "defaultEveryDays": 90 },
+        { "labTestCode": "CREAT", "displayName": "Creatinine", "defaultEveryDays": 90 }
+      ]
+    },
+    {
+      "saltTokens": ["hydroxychloroquine", "hcq"],
+      "tests": [
+        { "displayName": "Eye exam", "defaultEveryDays": 365 }
+      ]
+    }
+  ]
+}

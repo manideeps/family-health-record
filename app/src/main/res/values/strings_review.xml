@@ -1,0 +1,254 @@
+<resources>
+    <!-- Review strings (slice 7). -->
+
+    <!-- Queue -->
+    <string name="review_queue_title">Review queue</string>
+    <string name="review_queue_subtitle">AI drafts need confirmation before becoming health records</string>
+    <string name="review_queue_empty">Nothing to review. When a document has been read, its fields will appear here.</string>
+    <string name="review_queue_open">Review fields</string>
+    <string name="review_queue_draft_unreadable">Draft couldn\'t be read</string>
+    <string name="review_queue_second_read">Second read has differences</string>
+    <plurals name="review_to_check">
+        <item quantity="one">%1$d to check</item>
+        <item quantity="other">%1$d to check</item>
+    </plurals>
+    <string name="review_policy">Nothing becomes current automatically. Check every extracted medicine or result before confirming. Backfill records cannot create current medicine plans.</string>
+    <string name="review_cost">Estimated extraction cost %1$s</string>
+
+    <!-- Editor chrome -->
+    <string name="review_title">Review</string>
+    <string name="review_open_original">Open original</string>
+    <string name="review_manage_pages">Manage pages</string>
+    <string name="review_original_hide">Hide original</string>
+    <string name="review_original_show">Show original</string>
+    <string name="review_whole_page">Whole page</string>
+    <string name="review_whole_page_title">Original document</string>
+    <string name="review_whole_page_close">Close</string>
+    <string name="review_original_description">First page of the original document. Check the marked fields in the form against it.</string>
+    <string name="review_original_unavailable">The original can\'t be shown here. Use Open original instead.</string>
+    <string name="review_save_later">Save for later</string>
+    <string name="review_saving">Saving…</string>
+    <string name="review_read_again">Read again</string>
+    <string name="review_reject">Reject</string>
+    <string name="review_confirm">Confirm</string>
+    <string name="review_confirming">Confirming…</string>
+    <string name="review_show">Show</string>
+    <plurals name="review_more_to_do">
+        <item quantity="one">%1$d more thing to check after this</item>
+        <item quantity="other">%1$d more things to check after this</item>
+    </plurals>
+    <plurals name="review_summary_to_check">
+        <item quantity="one">%1$d field to check. Compare it with the original.</item>
+        <item quantity="other">%1$d fields to check. Compare them with the original.</item>
+    </plurals>
+
+    <!-- Owner and person confirmation -->
+    <string name="review_owner_missing">This document\'s person is no longer in the household. Reject this draft, or restore the person, before confirming.</string>
+    <string name="review_owner_missing_short">Person no longer in the household</string>
+    <string name="review_person_check">This is %1$s’s document</string>
+    <string name="review_person_match_true">The AI found a matching name on the document. That is only a hint: you decide.</string>
+    <string name="review_person_match_false">The AI did not find this person\'s name on the document. Check the original before confirming.</string>
+    <string name="review_person_match_unknown">The AI could not tell whose document this is. Check the original.</string>
+    <string name="review_document_date">Document date (YYYY-MM-DD)</string>
+
+    <!-- Field state badges -->
+    <string name="review_badge_check_this">Check this</string>
+    <string name="review_badge_unreadable">Unreadable</string>
+    <string name="review_as_written">As written: %1$s</string>
+    <string name="review_not_available">not available</string>
+    <string name="review_checked_against_original">I checked this against the original</string>
+
+    <!-- Medicines -->
+    <string name="review_section_medicines">Medicines · %1$d</string>
+    <string name="review_medicine_untitled">Medicine</string>
+    <string name="review_field_medicine">Medicine</string>
+    <string name="review_field_salt">Salt (generic name)</string>
+    <string name="review_field_dose">Dose</string>
+    <string name="review_field_unit">Unit</string>
+    <string name="review_field_frequency">Frequency: OD, BD, WEEKLY or SOS</string>
+    <string name="review_field_times">Times, comma separated</string>
+    <string name="review_field_duration">Duration in days, if written</string>
+    <string name="review_field_instructions">Instructions, if written</string>
+    <string name="review_weekdays_label">Weekdays</string>
+    <string name="review_weekday_mon">Mon</string>
+    <string name="review_weekday_tue">Tue</string>
+    <string name="review_weekday_wed">Wed</string>
+    <string name="review_weekday_thu">Thu</string>
+    <string name="review_weekday_fri">Fri</string>
+    <string name="review_weekday_sat">Sat</string>
+    <string name="review_weekday_sun">Sun</string>
+    <string name="review_make_current_history">Historical record — current plan disabled</string>
+    <string name="review_make_current_unreadable">Unreadable medicine — correct it before making it current</string>
+    <string name="review_make_current_taper">Taper needs an exact custom plan; it cannot be made current here</string>
+    <string name="review_make_current_ended">This course has ended — save it as history</string>
+    <string name="review_make_current">Make this a current medicine</string>
+
+    <!-- The dose spelled out under each medicine -->
+    <string name="review_dose_not_set">No dose set</string>
+    <string name="review_freq_od">Once a day</string>
+    <string name="review_freq_bd">Twice a day</string>
+    <string name="review_freq_tds">Three times a day</string>
+    <string name="review_freq_qid">Four times a day</string>
+    <string name="review_freq_hs">At bedtime</string>
+    <string name="review_freq_daily">Every day</string>
+    <string name="review_freq_weekly">Once a week</string>
+    <string name="review_freq_as_needed">Only when needed</string>
+    <string name="review_freq_unclear">Frequency not clear</string>
+    <string name="review_on_days">On %1$s</string>
+    <string name="review_at_times">At %1$s</string>
+
+    <!-- Daily high-alert acknowledgement -->
+    <string name="review_daily_ack_note">This is a high-alert medicine. Choose the weekday it is taken, or confirm that every day is what the original says.</string>
+    <string name="review_daily_ack_label">%1$s is set to %2$s. I checked the original: taking it every day is correct.</string>
+
+    <!-- Field labels of the other row types -->
+    <string name="review_field_test_name">Test name or code</string>
+    <string name="review_field_value">Value</string>
+    <string name="review_field_range_low">Range low</string>
+    <string name="review_field_range_high">Range high</string>
+    <string name="review_field_alias_code">Catalog code for alias</string>
+    <string name="review_field_vital_type">Type: BP, WEIGHT, HEIGHT, TEMP, SPO2 or PULSE</string>
+    <string name="review_field_systolic">Systolic</string>
+    <string name="review_field_diastolic">Diastolic</string>
+    <string name="review_field_visit_date">Visit date (YYYY-MM-DD)</string>
+    <string name="review_field_weight">Weight (kg)</string>
+    <string name="review_field_length">Length/height (cm)</string>
+    <string name="review_field_head">Head circumference (cm)</string>
+    <string name="review_field_name_as_written">Name as written</string>
+    <string name="review_field_dose_number">Dose number</string>
+    <string name="review_field_date_given">Date given (YYYY-MM-DD)</string>
+    <string name="review_field_brand">Brand</string>
+    <string name="review_field_batch">Batch</string>
+    <string name="review_field_site">Site</string>
+    <string name="review_field_vaccine_name">Vaccine name</string>
+    <string name="review_field_due_date">Due date (YYYY-MM-DD)</string>
+    <string name="review_field_bill_date">Bill date (YYYY-MM-DD)</string>
+    <string name="review_field_invoice">Invoice number</string>
+    <string name="review_field_total">Total</string>
+    <string name="review_field_currency">Currency (3 letters)</string>
+    <string name="review_field_category">Category: CONSULT, LAB, PHARMACY, IMAGING, HOSPITAL or OTHER</string>
+    <string name="review_field_payment">Payment mode</string>
+    <string name="review_field_item_description">Item %1$d description</string>
+    <string name="review_field_amount">Amount</string>
+    <string name="review_field_admission">Admission date</string>
+    <string name="review_field_discharge">Discharge date</string>
+    <string name="review_field_complaint">Complaint</string>
+    <string name="review_field_diagnoses">Diagnoses · one per line</string>
+    <string name="review_field_procedures">Procedures · one per line</string>
+    <string name="review_field_findings">Findings</string>
+    <string name="review_field_follow_up">Follow-up instructions</string>
+    <string name="review_field_advice">Advice</string>
+
+    <!-- Other sections -->
+    <string name="review_section_labs">Lab results · %1$d</string>
+    <string name="review_section_orders">Pending orders this report may fulfil</string>
+    <string name="review_section_vitals">Vitals · %1$d</string>
+    <string name="review_section_discharge">Discharge details</string>
+    <string name="review_section_visit">Visit details</string>
+    <string name="review_section_growth">Growth measurements</string>
+    <string name="review_section_vaccine_card">Vaccine card entries · %1$d</string>
+    <string name="review_section_vaccines_given">Vaccines given · %1$d</string>
+    <string name="review_section_next_vaccines">Next vaccines · %1$d</string>
+    <string name="review_section_bill">Bill details</string>
+    <string name="review_lab_unmapped">Unmapped lab name. Map it to the catalog once so future reports chart together.</string>
+    <string name="review_lab_suggested_code">Suggested catalog code: %1$s</string>
+    <string name="review_lab_save_alias">Save alias for this lab</string>
+    <string name="review_lab_saved_alias">Saved lab alias for future reports</string>
+    <string name="review_lab_alias_failed">Could not save alias</string>
+    <string name="review_order_suggested">Suggested</string>
+    <string name="review_order_blocked">Blocked</string>
+    <string name="review_order_visit_line">Visit %1$s</string>
+    <string name="review_order_link">Link this pending order to the confirmed lab report</string>
+    <string name="review_order_cannot_link">Cannot link until sample date and visit safeguards pass</string>
+    <string name="review_vital_default">Vital</string>
+    <string name="review_vaccine_default">Vaccine</string>
+    <string name="review_check_vital">I checked this vital against the original</string>
+    <string name="review_check_growth">I checked these measurements against the original</string>
+    <string name="review_check_vaccine">I checked this vaccine against the original</string>
+    <string name="review_check_bill">I checked this bill against the original</string>
+    <string name="review_check_visit">I checked these details against the original</string>
+    <string name="review_next_vaccine_schedule">Schedule this next vaccine after confirming</string>
+    <string name="review_due_as_written">Due as written: %1$s</string>
+    <string name="review_bill_facility_extracted">Extracted facility: %1$s. %2$s</string>
+    <string name="review_bill_facility_none">No facility</string>
+    <string name="review_bill_facility_header">Facility</string>
+    <string name="review_bill_add_facilities">Add facilities in Doctors &amp; facilities before linking this bill.</string>
+    <string name="review_visit_hospital">Hospital record</string>
+    <string name="review_visit_consultation">Consultation</string>
+    <string name="review_panel_title">Panel suggestion · %1$s</string>
+    <string name="review_panel_body">%1$s. Replacing separate parts with the panel may be simpler. Apply only if that matches what your doctor wants.</string>
+    <string name="review_panel_apply">Use %1$s panel</string>
+    <string name="review_next_visit_growth">Next visit from this growth sheet</string>
+    <string name="review_next_visit_document">Next visit from this document</string>
+    <string name="review_next_visit_date">Date (YYYY-MM-DD)</string>
+    <string name="review_next_visit_order">Test or item to prepare</string>
+    <string name="review_next_visit_check">I checked and want to create this future visit</string>
+    <string name="review_next_visit_backfill">Historical backfill — future visit disabled</string>
+
+    <!-- Dialogs and messages -->
+    <string name="review_reject_title">Reject this draft?</string>
+    <string name="review_reject_body">This removes the AI draft from the review queue. The original scanned document stays saved and can be read again later.</string>
+    <string name="review_reject_confirm">Reject draft</string>
+    <string name="review_rejecting">Rejecting…</string>
+    <string name="review_keep_reviewing">Keep reviewing</string>
+    <string name="review_change_owner">Change</string>
+    <string name="review_change_owner_title">Whose document is this?</string>
+    <string name="review_change_owner_hint">Pick the person this document belongs to. Nothing is filed until you confirm it.</string>
+    <string name="review_change_owner_current">Current</string>
+    <string name="review_change_owner_confirm_title">File this document under %1$s?</string>
+    <string name="review_change_owner_confirm_body">The scanned document and your edits stay as they are. You will need to confirm that this is %1$s’s document before it can be filed.</string>
+    <string name="review_change_owner_confirm">File under %1$s</string>
+    <string name="review_change_owner_saving">Changing…</string>
+    <string name="review_snack_owner_changed">Now filed under %1$s. Check that it is their document.</string>
+    <string name="review_error_change_owner">Could not change the person for this document.</string>
+    <string name="review_unsaved_title">Save your review changes?</string>
+    <string name="review_unsaved_body">Save this unfinished review so you can continue later, or discard the changes made since you opened it.</string>
+    <string name="review_unsaved_save">Save</string>
+    <string name="review_unsaved_discard">Discard</string>
+    <string name="review_unsaved_keep">Keep editing</string>
+    <string name="review_snack_saved_later">Draft saved for later</string>
+    <string name="review_snack_saved">Draft saved</string>
+    <string name="review_snack_confirmed">Confirmed and saved</string>
+    <string name="review_snack_rejected">Draft rejected. The original document is still saved.</string>
+    <string name="review_snack_pages">Pages updated. Re-run extraction if needed.</string>
+    <string name="review_snack_merged">Duplicate record merged.</string>
+    <string name="review_error_save">Could not save this draft.</string>
+    <string name="review_error_confirm">Check the fields before confirming.</string>
+    <string name="review_error_reject">Could not reject this draft.</string>
+
+    <!-- Unreadable draft -->
+    <string name="review_malformed_notice">The extracted fields are malformed. Read the document again or reject this draft; the original document remains available.</string>
+    <string name="review_malformed_title">Original record is safe</string>
+    <string name="review_malformed_default">The saved draft is not in the expected format.</string>
+    <string name="review_malformed_reason">This draft can\'t be confirmed. Read it again, or reject it.</string>
+
+    <!-- Why Confirm is not available yet (VIS-05); one per ReviewBlockerKind. %1$s is the row name. -->
+    <string name="review_row_medicine_n">medicine %1$d</string>
+    <string name="review_row_lab_n">lab result %1$d</string>
+    <string name="review_row_vital_n">vital %1$d</string>
+    <string name="review_row_vaccine_n">vaccine %1$d</string>
+    <string name="review_reason_document_date">Enter the document date as YYYY-MM-DD.</string>
+    <string name="review_reason_person">Confirm that this is %1$s’s document.</string>
+    <string name="review_reason_owner_missing">This document\'s person is no longer in the household.</string>
+    <string name="review_reason_medicine_unchecked">Check %1$s against the original.</string>
+    <string name="review_reason_lab_unverified">Check %1$s against the original.</string>
+    <string name="review_reason_vital_unchecked">Check %1$s against the original.</string>
+    <string name="review_reason_growth_unchecked">Check the growth measurements against the original.</string>
+    <string name="review_reason_vaccine_unchecked">Check %1$s against the original.</string>
+    <string name="review_reason_bill_unchecked">Check the bill against the original.</string>
+    <string name="review_reason_visit_unchecked">Check the visit details against the original.</string>
+    <string name="review_reason_medicine_name">Enter a name for %1$s.</string>
+    <string name="review_reason_salt_mismatch">The name of %1$s says it is a high-alert medicine, but its salt does not. Fix the salt so the safeguards apply.</string>
+    <string name="review_reason_taper">%1$s has a taper. Turn off “Make this a current medicine” to save it as history.</string>
+    <string name="review_reason_dose">Enter a dose for %1$s as a number.</string>
+    <string name="review_reason_unit">Enter a unit for %1$s.</string>
+    <string name="review_reason_frequency">Choose how often %1$s is taken: OD, BD, TDS, QID, HS, DAILY, WEEKLY or SOS.</string>
+    <string name="review_reason_times_missing">Enter the times for %1$s.</string>
+    <string name="review_reason_times_invalid">Write the times for %1$s like 08:00, 20:00.</string>
+    <string name="review_reason_weekday_invalid">Choose the weekdays for %1$s with the day buttons.</string>
+    <string name="review_reason_weekday_missing">Choose a weekday for %1$s.</string>
+    <string name="review_reason_days_mismatch">%1$s is set to %2$s, which means every day, but weekdays are chosen. Choose Weekly, or clear the weekdays.</string>
+    <string name="review_reason_duration">Enter the number of days for %1$s, or leave it empty.</string>
+    <string name="review_reason_course_ended">The course for %1$s has ended. Turn off “Make this a current medicine” to save it as history.</string>
+    <string name="review_reason_daily_high_alert">%1$s would be taken every day (%2$s). Choose a weekday, or confirm that daily is correct.</string>
+</resources>

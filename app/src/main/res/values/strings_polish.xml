@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Labs: why one result is not on a chart (only the unit case, which the person can act on). -->
+    <string name="labs_result_unit_unknown">Unit “%1$s” isn’t recognised for %2$s, so this result isn’t on the chart.</string>
+    <!-- Review: read the document again with the strongest model the AI provider offers (spec 6.3). -->
+    <string name="review_read_again_strong">Read again with stronger model</string>
+    <string name="review_strong_already_waiting">A reading is already waiting (it runs while charging). Try again after it finishes.</string>
+    <string name="review_strong_failed">The stronger reading could not be queued. Please try again.</string>
+    <string name="review_strong_queued">Queued for a stronger reading. You will review all extracted fields.</string>
+    <!-- Vitals: when a glucose reading was taken (spec 6.8). -->
+    <string name="vitals_glucose_context_title">When was it taken (optional)</string>
+    <string name="vitals_glucose_context_fasting">Fasting</string>
+    <string name="vitals_glucose_context_post_meal">After meal</string>
+    <string name="vitals_glucose_context_random">Random</string>
+    <!-- Medicine catalog (spec 6.3): what Review knows about a brand, and the household's own additions. Suggestions only. -->
+    <string name="review_medicine_interpreted">Interpreted: %1$s → %2$s</string>
+    <string name="review_medicine_interpreted_strength">Interpreted: %1$s → %2$s %3$s</string>
+    <string name="review_medicine_catalog_from_seed">Suggested from the built-in list. Check it against the original.</string>
+    <string name="review_medicine_catalog_from_custom">Suggested from your medicine catalog. Check it against the original.</string>
+    <string name="review_medicine_catalog_from_saved">Suggested from a medicine you saved before. Check it against the original.</string>
+    <string name="review_medicine_use_catalog_salt">Use %1$s</string>
+    <string name="review_medicine_not_in_catalog">Not in your medicine list</string>
+    <string name="review_medicine_add_catalog">Add to catalog</string>
+    <string name="review_medicine_catalog_added">Added to your medicine catalog</string>
+    <string name="review_medicine_catalog_add_failed">That could not be added to your medicine catalog.</string>
+    <string name="medicine_catalog_sheet_title">Add to medicine catalog</string>
+    <string name="medicine_catalog_sheet_note">Review will suggest this salt next time it reads this brand. It never fills in a strength.</string>
+    <string name="medicine_catalog_field_brand">Brand name</string>
+    <string name="medicine_catalog_field_salt">Salt (generic name)</string>
+    <string name="medicine_catalog_save">Add to catalog</string>
+    <string name="medicine_catalog_saving">Adding…</string>
+    <string name="medicine_catalog_cancel">Cancel</string>
+    <string name="medicine_catalog_header">Your medicine catalog additions</string>
+    <string name="medicine_catalog_note">Medicines you added from Review. They only suggest a salt. They never fill in a strength or change a medicine you already saved.</string>
+    <string name="medicine_catalog_empty">Nothing added yet. When Review does not recognise a medicine, it offers Add to catalog.</string>
+    <string name="medicine_catalog_meta_salt">Salt: %1$s</string>
+    <string name="medicine_catalog_remove">Remove</string>
+    <string name="medicine_catalog_remove_title">Remove from your catalog?</string>
+    <string name="medicine_catalog_remove_message">%1$s will no longer be suggested in Review. Medicines you already saved keep their salt.</string>
+    <string name="medicine_catalog_removed">Removed from your medicine catalog</string>
+    <string name="medicine_catalog_remove_failed">That could not be removed.</string>
+</resources>

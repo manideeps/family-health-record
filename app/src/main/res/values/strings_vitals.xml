@@ -1,0 +1,55 @@
+<resources>
+    <!-- Vitals strings (slice 6). -->
+    <string name="vitals_title">Vitals</string>
+    <string name="vitals_subtitle">Record measurements yourself between visits</string>
+    <string name="vitals_choose_person">Select a family member to record vitals.</string>
+    <string name="vitals_manual_note">Manual entries stay separate from reviewed visit sheets. Review confirmation never creates vitals here.</string>
+    <string name="vitals_add">Add reading</string>
+    <string name="vitals_empty">No manual vitals yet. Add blood pressure, temperature, SpO2 and other readings as you measure them.</string>
+    <string name="vitals_readings_header">Readings (%1$d)</string>
+    <string name="vitals_saved">%1$s saved</string>
+
+    <!-- Reading rows -->
+    <string name="vitals_outside_badge">Outside typical range</string>
+
+    <!-- Blood pressure chart: the words carry what the marks show (VIS-11, P-4) -->
+    <string name="vitals_bp_title">Blood pressure trend</string>
+    <string name="vitals_bp_hint">One bar per reading, from diastolic (lower) to systolic (upper). The shaded band is a typical resting range.</string>
+    <string name="vitals_bp_marker_note">Bars with square ends are readings outside the typical range.</string>
+    <string name="vitals_bp_desc">Blood pressure trend in mmHg. %1$s</string>
+    <string name="vitals_bp_point_in">%1$s: %2$s over %3$s, within the typical range</string>
+    <string name="vitals_bp_point_out">%1$s: %2$s over %3$s, outside the typical range: %4$s</string>
+    <string name="vitals_bp_systolic_high">systolic above %1$s</string>
+    <string name="vitals_bp_systolic_low">systolic below %1$s</string>
+    <string name="vitals_bp_diastolic_high">diastolic above %1$s</string>
+    <string name="vitals_bp_diastolic_low">diastolic below %1$s</string>
+    <string name="vitals_bp_findings_join">%1$s and %2$s</string>
+
+    <!-- Add-reading sheet -->
+    <string name="vitals_sheet_title">Add vital reading</string>
+    <string name="vitals_sheet_type">What did you measure?</string>
+    <string name="vitals_sheet_date">Date (YYYY-MM-DD)</string>
+    <string name="vitals_sheet_time">Time (HH:MM)</string>
+    <string name="vitals_sheet_systolic">Systolic</string>
+    <string name="vitals_sheet_diastolic">Diastolic</string>
+    <string name="vitals_sheet_note">Note (optional)</string>
+    <string name="vitals_sheet_save">Save</string>
+    <string name="vitals_sheet_saving">Saving…</string>
+    <string name="vitals_sheet_cancel">Cancel</string>
+    <string name="vitals_label_temp_c">Temperature (°C)</string>
+    <string name="vitals_label_temp_f">Temperature (°F)</string>
+    <string name="vitals_label_spo2">SpO2 (percent)</string>
+    <string name="vitals_label_pulse">Pulse (bpm)</string>
+    <string name="vitals_label_glucose">Glucose (mg/dL)</string>
+    <string name="vitals_label_weight">Weight (%1$s)</string>
+    <string name="vitals_label_height">Height (%1$s)</string>
+    <string name="vitals_label_head_circ">Head circumference (%1$s)</string>
+    <string name="vitals_label_muac">MUAC (%1$s)</string>
+
+    <!-- Validation -->
+    <string name="vitals_err_date">Use a valid date.</string>
+    <string name="vitals_err_time">Use a valid time (HH:MM).</string>
+    <string name="vitals_err_number">Enter a numeric value.</string>
+    <string name="vitals_err_bp">Enter systolic and diastolic values.</string>
+    <string name="vitals_err_generic">Could not save this reading.</string>
+</resources>

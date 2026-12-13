@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- History: restore an earlier version of a record (see HistoryRestoreRules). -->
+    <string name="audit_history_restore">Restore this version</string>
+    <string name="audit_history_restore_title">Restore this version?</string>
+    <string name="audit_history_restore_body">This replaces the current values with the ones from %1$s. The change is recorded and synced.</string>
+    <string name="audit_history_restore_confirm">Restore</string>
+    <string name="audit_history_restore_working">Restoring…</string>
+    <string name="audit_history_restore_cancel">Keep current values</string>
+    <string name="audit_history_restored">Restored the version from %1$s.</string>
+    <string name="audit_history_restore_same">That version already matches the current values. Nothing was changed.</string>
+    <string name="audit_history_restore_failed">That version could not be restored.</string>
+</resources>

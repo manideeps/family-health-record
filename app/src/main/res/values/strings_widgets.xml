@@ -1,0 +1,56 @@
+<resources>
+    <!-- Home-screen widgets (DESIGN-V3 slice 9, R-1, R-7, P-5). Provider labels and descriptions are here too. -->
+    <string name="widget_loading">Loading…</string>
+    <string name="widget_today_doses_description">Today\'s doses for one person. Mark a dose taken, with Undo; high-alert medicines open in the app.</string>
+    <string name="widget_quick_capture_description">Quick capture opens the scanner with your last person and backfill setting.</string>
+    <string name="widget_emergency_description">Emergency allergies and conditions for one person.</string>
+    <string name="widget_today_doses_label">Today\'s doses</string>
+    <string name="widget_quick_capture_label">Quick capture</string>
+    <string name="widget_emergency_label">Emergency card</string>
+
+    <!-- Today\'s doses -->
+    <string name="widget_today_title">TODAY\'S DOSES</string>
+    <string name="widget_status_overdue">Overdue</string>
+    <string name="widget_status_due">Due now</string>
+    <string name="widget_status_later">Later today</string>
+    <string name="widget_status_taken">Taken</string>
+    <string name="widget_status_given">Given</string>
+    <string name="widget_status_skipped">Skipped</string>
+    <string name="widget_button_taken">Taken</string>
+    <string name="widget_button_given">Given</string>
+    <!-- %1$s medicine -->
+    <string name="widget_button_taken_description">Mark %1$s taken</string>
+    <string name="widget_button_given_description">Mark %1$s given</string>
+    <string name="widget_button_open">Open</string>
+    <!-- %1$s medicine -->
+    <string name="widget_button_open_description">Open %1$s in the app</string>
+    <string name="widget_high_alert">High-alert medicine</string>
+    <string name="widget_high_alert_open_hint">Log this one in the app</string>
+    <plurals name="widget_more_doses">
+        <item quantity="one">%1$d more dose today · Open</item>
+        <item quantity="other">%1$d more doses today · Open</item>
+    </plurals>
+
+    <!-- R-1 confirmation row. %1$s medicine, %2$s time: "Folic acid marked taken, 8:05 am" -->
+    <string name="widget_marked_taken">%1$s marked taken, %2$s</string>
+    <string name="widget_marked_given">%1$s marked given, %2$s</string>
+    <string name="widget_marked_taken_generic">Dose marked taken, %1$s</string>
+    <string name="widget_marked_given_generic">Dose marked given, %1$s</string>
+    <string name="widget_undo">Undo</string>
+    <string name="widget_undo_description">Undo the dose just logged</string>
+
+    <!-- Quick capture -->
+    <string name="widget_capture_title">Quick capture</string>
+    <string name="widget_capture_choose_person">Opens the scanner; choose a person in the app if needed.</string>
+    <string name="widget_capture_for_person">For %1$s</string>
+    <string name="widget_capture_backfill">Historical backfill</string>
+    <string name="widget_capture_review">Review before saving</string>
+    <string name="widget_capture_action">Scan or import</string>
+
+    <!-- Emergency card -->
+    <string name="widget_emergency_title">EMERGENCY CARD</string>
+    <string name="widget_emergency_allergies">Allergies</string>
+    <string name="widget_emergency_conditions">Conditions</string>
+    <string name="widget_emergency_medicines">Medicines</string>
+    <string name="widget_emergency_open">Open full card</string>
+</resources>

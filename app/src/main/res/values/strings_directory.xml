@@ -1,0 +1,109 @@
+<resources>
+    <!-- Doctors and facilities directory (slice 8). -->
+    <string name="directory_title">Doctors &amp; facilities</string>
+    <string name="directory_note">Add and edit contacts here only. Review confirmation and backfill never create or change directory entries.</string>
+    <string name="directory_add_doctor">Add doctor</string>
+    <string name="directory_add_facility">Add facility</string>
+    <string name="directory_doctors_header">Doctors</string>
+    <string name="directory_facilities_header">Facilities</string>
+    <string name="directory_no_doctors">No doctors saved yet. Add the clinicians you see so visits and the emergency card can use them.</string>
+    <string name="directory_no_facilities">No facilities saved yet. Add a clinic, hospital or lab to keep its address and phone.</string>
+    <string name="directory_meta_notes">Visiting notes · %1$s</string>
+    <string name="directory_meta_lead_days">Test lead days · %1$d</string>
+    <string name="directory_meta_usual_tests">Usual tests · %1$s</string>
+    <string name="directory_call">Call</string>
+    <string name="directory_map">Open map</string>
+    <string name="directory_edit_contact">Edit contact</string>
+    <string name="directory_edit_defaults">Edit defaults</string>
+    <string name="directory_edit">Edit</string>
+    <string name="directory_remove">Remove</string>
+    <string name="directory_removing">Removing…</string>
+    <string name="directory_save">Save</string>
+    <string name="directory_saving">Saving…</string>
+    <string name="directory_cancel">Cancel</string>
+
+    <!-- Sheets -->
+    <string name="directory_sheet_add_doctor">Add doctor</string>
+    <string name="directory_sheet_edit_doctor">Edit doctor</string>
+    <string name="directory_sheet_add_facility">Add facility</string>
+    <string name="directory_sheet_edit_facility">Edit facility</string>
+    <string name="directory_sheet_defaults">%1$s defaults</string>
+    <string name="directory_field_name">Name</string>
+    <string name="directory_field_specialty">Specialty</string>
+    <string name="directory_field_phone">Phone</string>
+    <string name="directory_field_address">Address</string>
+    <string name="directory_field_maps">Maps link (optional)</string>
+    <string name="directory_linked_facility">Linked facility</string>
+    <string name="directory_facility_type">Type</string>
+    <string name="directory_defaults_hint">Set how far ahead to prepare tests and what this doctor usually orders. Changes apply only when you add them to a visit.</string>
+    <string name="directory_field_lead_days">Test lead days</string>
+    <string name="directory_field_notes">Visiting notes</string>
+    <string name="directory_field_usual_tests">Usual tests, one per line</string>
+    <string name="directory_learn">Learn from past visits</string>
+    <string name="directory_err_lead_days">Enter a whole number of lead days.</string>
+
+    <!-- Removing -->
+    <string name="directory_remove_doctor_title">Remove doctor?</string>
+    <string name="directory_remove_doctor_message">%1$s will be removed from your directory. Past visits that reference this doctor stay unchanged.</string>
+    <string name="directory_remove_facility_title">Remove facility?</string>
+    <string name="directory_remove_facility_message">%1$s will be removed from your directory. Reassign any linked doctors first.</string>
+
+    <!-- Results -->
+    <string name="directory_doctor_saved">Doctor saved</string>
+    <string name="directory_doctor_save_failed">Could not save doctor</string>
+    <string name="directory_defaults_saved">Doctor defaults saved</string>
+    <string name="directory_defaults_save_failed">Could not save doctor defaults</string>
+    <string name="directory_facility_saved">Facility saved</string>
+    <string name="directory_facility_save_failed">Could not save facility</string>
+    <string name="directory_doctor_removed">Doctor removed</string>
+    <string name="directory_doctor_remove_failed">Could not remove doctor</string>
+    <string name="directory_facility_removed">Facility removed</string>
+    <string name="directory_facility_remove_failed">Could not remove facility</string>
+    <string name="directory_learn_none">No new usual tests found in past visits</string>
+    <string name="directory_learn_failed">Could not learn from past visits</string>
+    <plurals name="directory_learn_added">
+        <item quantity="one">Added %d usual test from past visits</item>
+        <item quantity="other">Added %d usual tests from past visits</item>
+    </plurals>
+
+    <!-- Lab name aliases (slice 8). -->
+    <string name="lab_alias_title">Lab name aliases</string>
+    <string name="lab_alias_note">Map printed lab names to catalog codes. Add and edit aliases here or during lab review. Review confirmation never creates or changes aliases automatically.</string>
+    <string name="lab_alias_add_button">Add alias</string>
+    <string name="lab_alias_saved_header">Saved aliases</string>
+    <string name="lab_alias_empty">No aliases saved yet. Unmapped names in lab review can be saved once and reused.</string>
+    <string name="lab_alias_meta_catalog">Catalog · %1$s</string>
+    <string name="lab_alias_meta_facility">Facility · %1$s</string>
+    <string name="lab_alias_all_facilities">All facilities</string>
+    <string name="lab_alias_meta_unit">Unit as printed · %1$s</string>
+    <string name="lab_alias_edit">Edit</string>
+    <string name="lab_alias_remove">Remove</string>
+    <string name="lab_alias_removing">Removing…</string>
+    <string name="lab_alias_sheet_add">Add lab alias</string>
+    <string name="lab_alias_sheet_edit">Edit lab alias</string>
+    <string name="lab_alias_field_text">Printed name on report</string>
+    <string name="lab_alias_field_code">Catalog code</string>
+    <string name="lab_alias_field_unit">Unit as printed (optional)</string>
+    <string name="lab_alias_scope">Scope</string>
+    <string name="lab_alias_save_hint">Enter the printed name and a catalog code that exists.</string>
+    <string name="lab_alias_save">Save</string>
+    <string name="lab_alias_saving">Saving…</string>
+    <string name="lab_alias_cancel">Cancel</string>
+    <string name="lab_alias_remove_title">Remove alias?</string>
+    <string name="lab_alias_remove_message">\"%1$s\" will no longer map to %2$s. Past confirmed lab results stay unchanged.</string>
+    <string name="lab_alias_saved">Alias saved</string>
+    <string name="lab_alias_save_failed">Could not save alias</string>
+    <string name="lab_alias_removed">Alias removed</string>
+    <string name="lab_alias_remove_failed">Could not remove alias</string>
+
+    <!-- Audit history (slice 8). -->
+    <string name="audit_history_link">History</string>
+    <string name="audit_history_entity_title">History · %1$s</string>
+    <string name="audit_history_entity_subtitle">%1$s changes on this device and synced phones</string>
+    <string name="audit_history_household_title">Recent changes</string>
+    <string name="audit_history_household_subtitle">Latest edits across your household records</string>
+    <string name="audit_history_readonly">Read-only audit trail. Viewing history never changes your records.</string>
+    <string name="audit_history_empty">No recorded changes yet.</string>
+    <string name="audit_history_dual_edit">Edited on both phones within the same minute</string>
+    <string name="audit_history_close">Close</string>
+</resources>

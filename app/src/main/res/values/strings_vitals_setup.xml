@@ -1,0 +1,12 @@
+<resources>
+    <!-- Vitals: optional link to a visit or a document (spec 6.8 R1) -->
+    <string name="vitals_link_title">Link to (optional)</string>
+    <string name="vitals_link_hint">Pick one visit or one document this reading belongs to.</string>
+    <string name="vitals_link_none">No link</string>
+    <string name="vitals_link_visit">Visit %1$s</string>
+    <string name="vitals_link_visit_doctor">Visit %1$s · %2$s</string>
+    <string name="vitals_link_document">Document %1$s · %2$s</string>
+
+    <!-- Setup checklist: phone-maker autostart guidance (spec 6.18 R2). The path itself comes from PhoneMaker. -->
+    <string name="setup_autostart_advice">On %1$s phones, also allow autostart: %2$s. Names vary by phone version.</string>
+</resources>

@@ -1,0 +1,176 @@
+<resources>
+    <!-- Health profile: allergies and conditions (slice 8). -->
+    <string name="profile_title">Allergies &amp; conditions</string>
+    <string name="profile_subtitle">Recorded by you for visits and emergencies</string>
+    <string name="profile_choose_person">Select a family member to manage allergies and conditions.</string>
+    <string name="profile_note">Add only what you know to be accurate. Document review never creates these entries automatically.</string>
+    <string name="profile_add_allergy">Add allergy</string>
+    <string name="profile_add_condition">Add condition</string>
+    <string name="profile_allergies_header">Allergies</string>
+    <string name="profile_conditions_active_header">Active conditions</string>
+    <string name="profile_conditions_resolved_header">Resolved conditions</string>
+    <string name="profile_no_allergies">No allergies recorded yet.</string>
+    <string name="profile_no_conditions">No active conditions recorded.</string>
+    <string name="profile_edit">Edit</string>
+    <string name="profile_remove">Remove</string>
+    <string name="profile_this_person">this person</string>
+
+    <!-- Row facts and badges (words, not colour alone) -->
+    <string name="profile_severity_mild">Mild</string>
+    <string name="profile_severity_moderate">Moderate</string>
+    <string name="profile_severity_severe">Severe</string>
+    <string name="profile_meta_reaction">Reaction · %1$s</string>
+    <string name="profile_meta_clinician">Clinician noted</string>
+    <string name="profile_meta_notes">Notes · %1$s</string>
+    <string name="profile_meta_since">Since %1$s</string>
+    <string name="profile_badge_resolved">Resolved</string>
+
+    <!-- Sheets -->
+    <string name="profile_sheet_add_allergy">Add allergy</string>
+    <string name="profile_sheet_edit_allergy">Edit allergy</string>
+    <string name="profile_sheet_add_condition">Add condition</string>
+    <string name="profile_sheet_edit_condition">Edit condition</string>
+    <string name="profile_field_substance">Substance</string>
+    <string name="profile_field_reaction">Reaction, if known</string>
+    <string name="profile_field_severity">Severity</string>
+    <string name="profile_field_notes">Notes</string>
+    <string name="profile_field_condition">Condition</string>
+    <string name="profile_field_since">Since · YYYY-MM-DD (optional)</string>
+    <string name="profile_field_status">Status</string>
+    <string name="profile_status_active">Active</string>
+    <string name="profile_status_resolved">Resolved</string>
+    <string name="profile_save">Save</string>
+    <string name="profile_saving">Saving…</string>
+    <string name="profile_cancel">Cancel</string>
+    <string name="profile_err_duplicate_allergy">This allergy is already recorded.</string>
+    <string name="profile_err_duplicate_condition">This condition is already recorded.</string>
+    <string name="profile_err_since">Use a valid since date, for example 2020-03-01.</string>
+
+    <!-- Removal and results -->
+    <string name="profile_remove_allergy_title">Remove allergy?</string>
+    <string name="profile_remove_allergy_message">%1$s will be removed from %2$s\'s profile.</string>
+    <string name="profile_remove_condition_title">Remove condition?</string>
+    <string name="profile_remove_condition_message">%1$s will be removed from %2$s\'s profile.</string>
+    <string name="profile_allergy_saved">Allergy saved</string>
+    <string name="profile_allergy_save_failed">Could not save allergy</string>
+    <string name="profile_allergy_removed">Allergy removed</string>
+    <string name="profile_allergy_remove_failed">Could not remove allergy</string>
+    <string name="profile_condition_saved">Condition saved</string>
+    <string name="profile_condition_save_failed">Could not save condition</string>
+    <string name="profile_condition_removed">Condition removed</string>
+    <string name="profile_condition_remove_failed">Could not remove condition</string>
+
+    <!-- Fever diary (slice 8) -->
+    <string name="fever_title">Fever diary</string>
+    <string name="fever_subtitle">Record temperatures and as-needed medicine yourself</string>
+    <string name="fever_choose_person">Select a child to track a fever episode.</string>
+    <string name="fever_children_only">Fever diary is for children. Mark this person as a child in their profile to use the fever diary.</string>
+    <string name="fever_note">These entries are your own notes for the clinician. They never give medical advice or dosing guidance.</string>
+    <string name="fever_start">Start episode</string>
+    <string name="fever_add_reading">Add reading</string>
+    <string name="fever_end">End episode</string>
+    <string name="fever_in_progress">Episode in progress</string>
+    <string name="fever_started">Started %1$s</string>
+    <string name="fever_when">%1$s, %2$s</string>
+    <string name="fever_readings_header">Readings</string>
+    <string name="fever_no_readings">No readings yet. Add the first temperature.</string>
+    <string name="fever_past_header">Past episodes</string>
+    <string name="fever_none">No fever episodes yet. Start an episode when you begin tracking temperatures.</string>
+    <string name="fever_past_title">%1$s to %2$s</string>
+    <string name="fever_meta_max">Highest %1$s</string>
+    <string name="fever_meta_no_readings">No readings recorded</string>
+    <string name="fever_meta_no_medicine">No medicine recorded</string>
+    <string name="fever_meta_medicine">Medicine · %1$s %2$s</string>
+    <string name="fever_meta_notes">Notes · %1$s</string>
+    <string name="fever_badge_medicine">Medicine given</string>
+    <plurals name="fever_meta_readings">
+        <item quantity="one">%1$d reading</item>
+        <item quantity="other">%1$d readings</item>
+    </plurals>
+    <plurals name="fever_meta_doses">
+        <item quantity="one">%1$d dose · %2$s</item>
+        <item quantity="other">%1$d doses · %2$s</item>
+    </plurals>
+
+    <!-- Fever sheets -->
+    <string name="fever_sheet_start">Start fever episode</string>
+    <string name="fever_sheet_reading">Add reading</string>
+    <string name="fever_sheet_end">End fever episode</string>
+    <string name="fever_hint_start">Record when you started tracking this illness.</string>
+    <string name="fever_hint_units">Temperatures use %1$s.</string>
+    <string name="fever_hint_end">Close this episode when the fever has settled.</string>
+    <string name="fever_field_date">Date · YYYY-MM-DD</string>
+    <string name="fever_field_time">Time · HH:MM</string>
+    <string name="fever_field_notes_optional">Notes, if any</string>
+    <string name="fever_field_notes">Notes</string>
+    <string name="fever_field_temperature">Temperature · %1$s</string>
+    <string name="fever_field_end_date">End date · YYYY-MM-DD</string>
+    <string name="fever_field_end_time">End time · HH:MM</string>
+    <string name="fever_medicine_label">Medicine given (optional)</string>
+    <string name="fever_medicine_none">None</string>
+    <string name="fever_medicine_plan">From plan</string>
+    <string name="fever_medicine_free">Free text</string>
+    <string name="fever_field_amount_unit">Amount · %1$s</string>
+    <string name="fever_field_amount">Amount given</string>
+    <string name="fever_field_medicine_name">Medicine name</string>
+    <string name="fever_default_dose_unit">dose</string>
+    <string name="fever_start_action">Start</string>
+    <string name="fever_save">Save</string>
+    <string name="fever_saving">Saving…</string>
+    <string name="fever_cancel">Cancel</string>
+    <string name="fever_err_person">Choose a person first.</string>
+    <string name="fever_err_datetime">Use a valid date and time.</string>
+    <string name="fever_err_start_future">Start time cannot be in the future.</string>
+    <string name="fever_err_reading_future">Reading time cannot be in the future.</string>
+    <string name="fever_err_temperature">Enter a temperature.</string>
+    <string name="fever_err_plan">Choose an as-needed medicine.</string>
+    <string name="fever_err_amount">Enter the amount given.</string>
+    <string name="fever_err_medicine_name">Enter the medicine name.</string>
+    <string name="fever_err_end_before">End time must be after the episode start and last reading.</string>
+    <string name="fever_episode_started">Fever episode started</string>
+    <string name="fever_episode_start_failed">Could not start episode</string>
+    <string name="fever_reading_saved">Reading saved</string>
+    <string name="fever_reading_save_failed">Could not save reading</string>
+    <string name="fever_episode_ended">Episode ended</string>
+    <string name="fever_episode_end_failed">Could not end episode</string>
+
+    <!-- Diary (slice 8) -->
+    <string name="diary_title">Diary</string>
+    <string name="diary_subtitle">A quick daily check-in for your clinician</string>
+    <string name="diary_choose_person">Select a family member to record symptoms.</string>
+    <string name="diary_adults_only">Diary is for adults. Use Growth and vaccines for child health tracking.</string>
+    <string name="diary_note">These entries are your own notes for the clinician. They never give medical advice.</string>
+    <string name="diary_today_title">Today · %1$s</string>
+    <string name="diary_today_hint">Pain, stiffness, fatigue and overall impact usually take under 30 seconds.</string>
+    <string name="diary_pain">Pain</string>
+    <string name="diary_fatigue">Fatigue</string>
+    <string name="diary_global">Overall impact</string>
+    <string name="diary_stiffness_header">Morning stiffness</string>
+    <string name="diary_stiffness_none">None</string>
+    <string name="diary_stiffness_minutes">%1$d min</string>
+    <string name="diary_flare_day">Flare day</string>
+    <string name="diary_joints_header">Joint counts from your clinician</string>
+    <string name="diary_joints_hint">Record tender and swollen joint counts from your doctor\'s sheet. DAS28 uses these with your latest verified CRP or ESR.</string>
+    <string name="diary_tender">Tender joints 0–28</string>
+    <string name="diary_swollen">Swollen joints 0–28</string>
+    <string name="diary_das28_preview">DAS28-%1$s %2$s</string>
+    <string name="diary_das28_needs_lab">Add a verified CRP or ESR result to preview DAS28.</string>
+    <string name="diary_side_effects_header">Side effects today</string>
+    <string name="diary_side_effects_hint">Tap a quick pick for each medicine if something bothered you today.</string>
+    <string name="diary_function_label">Function score 0–30 (optional)</string>
+    <string name="diary_rapid3_preview">RAPID3 %1$s</string>
+    <string name="diary_add_function">Add optional function score</string>
+    <string name="diary_notes">Notes (optional)</string>
+    <string name="diary_saving">Saving…</string>
+    <string name="diary_save">Save today\'s entry</string>
+    <string name="diary_update">Update today\'s entry</string>
+    <string name="diary_saved">Today\'s diary entry saved</string>
+    <string name="diary_updated">Today\'s diary entry updated</string>
+    <string name="diary_save_failed">Could not save this diary entry.</string>
+    <string name="diary_previous_header">Previous entries</string>
+    <string name="diary_hist_pain">Pain %1$s/10</string>
+    <string name="diary_hist_fatigue">Fatigue %1$s/10</string>
+    <string name="diary_hist_stiffness">Morning stiffness %1$d min</string>
+    <string name="diary_badge_flare">Flare</string>
+    <string name="diary_badge_das28">DAS28 %1$s</string>
+</resources>

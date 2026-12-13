@@ -1,0 +1,122 @@
+<resources>
+    <!-- Events strings (slice 6): Health events list, detail and sheets. -->
+    <string name="events_title">Health events</string>
+    <string name="events_subtitle">Hospital stays, births, deliveries and surgeries</string>
+    <string name="events_add">Add health event</string>
+    <string name="events_empty">No health events. Group records from a hospital stay, surgery, birth or delivery without changing any current medicine plan.</string>
+    <plurals name="events_records">
+        <item quantity="one">%1$d record</item>
+        <item quantity="other">%1$d records</item>
+    </plurals>
+    <string name="events_unknown_person">Unknown person</string>
+    <string name="events_cancel">Cancel</string>
+    <string name="events_saving">Saving…</string>
+
+    <string name="events_type_surgery">Surgery</string>
+    <string name="events_type_delivery">Delivery</string>
+    <string name="events_type_birth">Birth</string>
+    <string name="events_type_hospital">Hospital stay</string>
+    <string name="events_type_other">Other</string>
+    <string name="events_type_generic">Health event</string>
+
+    <string name="events_meta_hospital">Hospital: %1$s</string>
+    <string name="events_meta_doctor">Doctor: %1$s</string>
+    <string name="events_meta_approximate">Dates are approximate</string>
+    <string name="events_historical">This capture is a historical record</string>
+    <string name="events_capture">Capture record</string>
+    <string name="events_edit">Edit</string>
+    <string name="events_claim_pdf">Claim PDF</string>
+    <string name="events_share_zip">Share ZIP</string>
+    <string name="events_history">History</string>
+    <string name="events_archive">Archive event</string>
+
+    <string name="events_section_timeline">Timeline</string>
+    <string name="events_attach">Attach</string>
+    <string name="events_visits_bills">Visits &amp; bills</string>
+    <string name="events_no_records">No linked records. Capture or attach discharge summaries, reports, prescriptions and bills for this event.</string>
+    <string name="events_remove">Remove</string>
+    <string name="events_kind_document">Document</string>
+    <string name="events_kind_visit">Visit</string>
+    <string name="events_kind_bill">Bill</string>
+    <string name="events_review_hint">Review this record before relying on it for claims or sharing.</string>
+    <string name="events_bill_title">Bill · %1$s</string>
+    <string name="events_error_remove_record">Could not remove this record link.</string>
+    <string name="events_error_remove_visit">Could not remove this visit link.</string>
+    <string name="events_error_remove_bill">Could not remove this bill link.</string>
+    <string name="events_error_clear_followup">Could not clear the follow-up link.</string>
+    <string name="events_error_archive">Could not archive this event.</string>
+
+    <string name="events_related">Related event</string>
+    <string name="events_related_inverse">Related to this event</string>
+    <string name="events_related_title">%1$s · %2$s</string>
+
+    <string name="events_section_followups">Follow-up appointments</string>
+    <string name="events_followup_visit_title">Visit · %1$s</string>
+    <string name="events_followup_visit_meta">Visit on %1$s</string>
+    <string name="events_followup_linked">Follow-up on %1$s</string>
+    <string name="events_followup_none">No follow-up appointment linked</string>
+    <string name="events_followup_link">Link existing</string>
+    <string name="events_followup_schedule">Schedule new</string>
+    <string name="events_followup_clear">Clear link</string>
+
+    <string name="events_link_title">Link follow-up appointment</string>
+    <string name="events_link_body">Choose a planned or booked appointment on or after %1$s.</string>
+    <string name="events_link_none">No eligible appointments for this person.</string>
+    <string name="events_link_confirm">Link</string>
+    <string name="events_link_need">Choose an appointment to link.</string>
+    <string name="events_error_link">Could not link this appointment.</string>
+
+    <string name="events_create_title">Schedule follow-up appointment</string>
+    <string name="events_create_body">Creates a planned appointment linked to this visit. Review confirmation still creates its own source-linked appointments when you confirm a document.</string>
+    <string name="events_create_date">Date (YYYY-MM-DD)</string>
+    <string name="events_create_notes">Notes, optional</string>
+    <string name="events_create_confirm">Create</string>
+    <string name="events_error_create_date">Use a date in YYYY-MM-DD format.</string>
+    <string name="events_error_create">Could not create this follow-up appointment.</string>
+
+    <string name="events_archive_title">Archive health event?</string>
+    <string name="events_archive_hidden">\"%1$s\" will be hidden from your event list.</string>
+    <string name="events_archive_unlink">Unlink %1$d document(s), %2$d visit(s) and %3$d bill(s).</string>
+    <string name="events_archive_related">Clear %1$d related-event link(s) pointing here.</string>
+    <string name="events_archive_understand">I understand linked records stay in the vault and are only unlinked from this event.</string>
+    <string name="events_archive_confirm">Archive</string>
+    <string name="events_archive_need">Tick the box to confirm before archiving.</string>
+
+    <string name="events_attach_title">Attach records</string>
+    <string name="events_attach_body">Only unlinked records and records already in this event are shown. Records in another event are left untouched.</string>
+    <string name="events_attach_none">No available records for this person.</string>
+    <string name="events_attach_meta">%1$s · %2$s</string>
+    <string name="events_save_links">Save links</string>
+    <string name="events_error_links">Could not update record links.</string>
+
+    <string name="events_other_title">Link visits and bills</string>
+    <string name="events_other_body">Only unlinked records and records already in this event are shown.</string>
+    <string name="events_other_visits">Visits</string>
+    <string name="events_other_bills">Bills</string>
+    <string name="events_other_none">No available visits or bills for this person.</string>
+    <string name="events_other_visit_label">%1$s · %2$s</string>
+    <string name="events_error_other_links">Could not update visit and bill links.</string>
+
+    <string name="events_editor_add">Add health event</string>
+    <string name="events_editor_edit">Edit health event</string>
+    <string name="events_field_person">Person</string>
+    <string name="events_field_title">Event title</string>
+    <string name="events_field_type">Type</string>
+    <string name="events_field_start">Start date (YYYY-MM-DD)</string>
+    <string name="events_field_end">End date, if complete</string>
+    <string name="events_field_approximate">Dates are approximate</string>
+    <string name="events_field_hospital">Hospital, if known</string>
+    <string name="events_field_doctor">Doctor, if known</string>
+    <string name="events_field_notes">Notes</string>
+    <string name="events_field_related">Related event</string>
+    <string name="events_field_related_none">No related event</string>
+    <string name="events_field_related_same">Same person</string>
+    <string name="events_field_related_other">Other household member</string>
+    <string name="events_related_candidate_date">%1$s · %2$s</string>
+    <string name="events_related_candidate_person">%1$s · %2$s</string>
+    <string name="events_editor_save">Save</string>
+    <string name="events_error_person_title">Choose a person and enter a title.</string>
+    <string name="events_error_dates">Use dates in YYYY-MM-DD format.</string>
+    <string name="events_error_end_before_start">End date cannot be before start date.</string>
+    <string name="events_error_save">Could not save this health event.</string>
+</resources>

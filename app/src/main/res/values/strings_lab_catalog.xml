@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Your own lab tests: additions to the built-in lab catalog (shown on the lab alias screen) -->
+    <string name="lab_custom_header">Your own lab tests</string>
+    <string name="lab_custom_note">Add a test the built-in catalog does not have, then map printed names to it with an alias. A test you add shows up on the other phones too.</string>
+    <string name="lab_custom_add_button">Add a test</string>
+    <string name="lab_custom_empty">No tests of your own yet. Add one when a report lists a test that cannot be mapped.</string>
+    <string name="lab_custom_meta_code">Code · %1$s</string>
+    <string name="lab_custom_meta_unit">Unit · %1$s</string>
+    <string name="lab_custom_meta_text">Text result</string>
+    <string name="lab_custom_meta_panel">Panel · %1$s</string>
+    <string name="lab_custom_edit">Edit</string>
+    <string name="lab_custom_remove">Remove</string>
+    <string name="lab_custom_sheet_add">Add a lab test</string>
+    <string name="lab_custom_sheet_edit">Edit lab test</string>
+    <string name="lab_custom_field_code">Code (capital letters, digits, _)</string>
+    <string name="lab_custom_field_name">Test name</string>
+    <string name="lab_custom_field_unit">Unit</string>
+    <string name="lab_custom_kind">Result is</string>
+    <string name="lab_custom_kind_number">A number</string>
+    <string name="lab_custom_kind_text">Text</string>
+    <string name="lab_custom_panel">Panel (optional)</string>
+    <string name="lab_custom_panel_none">None</string>
+    <string name="lab_custom_save">Save</string>
+    <string name="lab_custom_saving">Saving…</string>
+    <string name="lab_custom_cancel">Cancel</string>
+    <string name="lab_custom_remove_title">Remove this test?</string>
+    <string name="lab_custom_remove_message">%1$s (%2$s) will leave the catalog. It can only be removed while no lab result or alias uses it.</string>
+    <string name="lab_custom_saved">Test saved</string>
+    <string name="lab_custom_save_failed">Could not save the test</string>
+    <string name="lab_custom_removed">Test removed</string>
+    <string name="lab_custom_remove_failed">Could not remove the test</string>
+</resources>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Family sync notifications (channel "sync"). No names, accounts or record details. -->
+    <string name="sync_reconnect_notification_title">Reconnect Google Drive to keep syncing</string>
+    <string name="sync_reconnect_notification_text">Changes are saved on this phone. Open the app and reconnect Google Drive to share them.</string>
+    <string name="sync_foreground_notification_title">Syncing family records</string>
+
+    <!-- Settings > Backup & Drive > Family sync -->
+    <string name="family_sync_title">Family sync</string>
+    <string name="family_sync_intro_1">Keep two family phones in step through the Google account connected for Drive.</string>
+    <string name="family_sync_intro_2">Both phones need the same family passphrase.</string>
+    <string name="family_sync_intro_3">If the passphrase is lost, the sync history can\'t be read again. Documents in Drive stay readable.</string>
+    <string name="family_sync_setup_button">Set up family sync</string>
+    <string name="family_sync_join_button">Join a family</string>
+    <string name="family_sync_reason_drive">Connect Google Drive first. Sync goes through that account.</string>
+
+    <!-- Status line. The age phrases are shared by "Synced %s" and "Last synced %s". -->
+    <string name="family_sync_age_now">just now</string>
+    <plurals name="family_sync_age_minutes">
+        <item quantity="one">%d min ago</item>
+        <item quantity="other">%d min ago</item>
+    </plurals>
+    <plurals name="family_sync_age_hours">
+        <item quantity="one">%d hour ago</item>
+        <item quantity="other">%d hours ago</item>
+    </plurals>
+    <plurals name="family_sync_age_days">
+        <item quantity="one">%d day ago</item>
+        <item quantity="other">%d days ago</item>
+    </plurals>
+    <string name="family_sync_status_synced">Synced %s</string>
+    <string name="family_sync_last_synced">Last synced %s.</string>
+    <string name="family_sync_status_never">Not synced yet</string>
+    <string name="family_sync_status_never_note">The first sync starts when this phone is online.</string>
+    <string name="family_sync_status_reconnect">Reconnect Google Drive</string>
+    <string name="family_sync_status_reconnect_note">Changes are saved on this phone and will sync once Google Drive is reconnected.</string>
+    <string name="family_sync_status_wrong_account">Different Google account</string>
+    <string name="family_sync_status_wrong_account_note">Google Drive is connected with another account than the one used for sync. Nothing was written. Connect Google Drive with the sync account.</string>
+    <string name="family_sync_status_update">Update the app to keep syncing</string>
+    <string name="family_sync_status_update_note">Another phone uses a newer version of the app. Changes stay on this phone until you update.</string>
+    <string name="family_sync_status_paused">Paused</string>
+    <string name="family_sync_status_paused_note">Changes are saved on this phone and will sync after you resume.</string>
+    <string name="family_sync_status_retrying">Couldn\'t sync just now</string>
+    <string name="family_sync_status_retrying_note">Sync will try again by itself.</string>
+
+    <!-- Restoring the family's records after joining or reinstalling -->
+    <string name="family_sync_restore_running">Restoring family records…</string>
+    <string name="family_sync_restore_running_note">Sync starts when this finishes. You can leave this screen.</string>
+    <string name="family_sync_restore_description">Restoring family records</string>
+    <plurals name="family_sync_restore_done">
+        <item quantity="one">Restored %d record</item>
+        <item quantity="other">Restored %d records</item>
+    </plurals>
+    <string name="family_sync_restore_none">No family snapshot yet</string>
+    <string name="family_sync_restore_none_note">Open Family sync on the first phone and tap Sync now. Then tap Try again here.</string>
+    <string name="family_sync_restore_update">Update the app on this phone</string>
+    <string name="family_sync_restore_update_note">The family\'s snapshot was written by a newer version of the app. Update this app, then tap Try again.</string>
+    <string name="family_sync_restore_failed">Couldn\'t restore family records</string>
+    <string name="family_sync_restore_unreadable_note">The family snapshot couldn\'t be read. Try again later.</string>
+    <string name="family_sync_restore_retry">Try again</string>
+    <string name="family_sync_now_reason_restoring">Sync starts once the family records are restored.</string>
+
+    <!-- Account -->
+    <string name="family_sync_account">Syncing as %s</string>
+    <string name="family_sync_account_check_badge">Check this account</string>
+    <string name="family_sync_account_check_title">Is this the right account?</string>
+    <string name="family_sync_account_check_note">Sync used %s, the account Google Drive was connected with.</string>
+    <string name="family_sync_account_yes">Yes, that\'s right</string>
+    <string name="family_sync_account_no">No, it\'s a different account</string>
+    <string name="family_sync_account_wrong_help">Sync only uses the account Google Drive was connected with. Connect Google Drive again with the right Google account in the Google Drive section above.</string>
+
+    <!-- Controls -->
+    <string name="family_sync_pause_title">Pause sync</string>
+    <string name="family_sync_pause_meta_off">Sync runs about every 15 minutes while the phone is online.</string>
+    <string name="family_sync_pause_meta_on">Sync is paused. Changes stay on this phone.</string>
+    <string name="family_sync_now">Sync now</string>
+    <string name="family_sync_now_reason_paused">Resume sync to sync now.</string>
+    <string name="family_sync_now_reason_drive">Connect Google Drive to sync.</string>
+    <string name="family_sync_now_started">Sync requested. The status above updates when it finishes.</string>
+    <string name="family_sync_now_unavailable">Sync isn\'t ready on this phone yet. Try again after restarting the app.</string>
+    <string name="family_sync_this_phone">This phone: %s</string>
+    <string name="family_sync_leave">Leave family</string>
+
+    <!-- Leave confirmation -->
+    <string name="family_sync_leave_title">Leave family sync?</string>
+    <string name="family_sync_leave_body_1">This phone stops syncing and forgets the family key.</string>
+    <string name="family_sync_leave_body_2">Records and documents on this phone and in Google Drive are not deleted.</string>
+    <string name="family_sync_leave_body_3">To sync again, join the family with the passphrase.</string>
+    <string name="family_sync_cancel">Cancel</string>
+
+    <!-- Passphrase sheet -->
+    <string name="family_sync_setup_title">Set up family sync</string>
+    <string name="family_sync_join_title">Join a family</string>
+    <string name="family_sync_setup_intro_1">Choose a passphrase of at least 12 characters. You will enter the same one on the other phone.</string>
+    <string name="family_sync_setup_intro_2">If it is lost, the sync history can\'t be read again. Documents in Drive stay readable.</string>
+    <string name="family_sync_join_intro">Enter the family passphrase you chose on the first phone.</string>
+    <string name="family_sync_passphrase_label">Family passphrase</string>
+    <string name="family_sync_confirm_label">Repeat the passphrase</string>
+    <string name="family_sync_reason_short">Use at least 12 characters.</string>
+    <string name="family_sync_reason_match">The two passphrases don\'t match.</string>
+    <string name="family_sync_submit_setup">Create family</string>
+    <string name="family_sync_submit_join">Join family</string>
+    <string name="family_sync_working">Working…</string>
+    <string name="family_sync_progress_note">Checking the passphrase and Google Drive. This takes a few seconds.</string>
+    <string name="family_sync_progress_description">Setting up family sync</string>
+    <string name="family_sync_switch_to_setup">Set up a new family instead</string>
+    <string name="family_sync_switch_to_join">Join the existing family instead</string>
+
+    <!-- Plain-language failures -->
+    <string name="family_sync_problem_wrong_passphrase">That passphrase doesn\'t open this family. Check it and try again.</string>
+    <string name="family_sync_problem_no_family">No family was found in this Google Drive. Set it up on the first phone, or create a new family here.</string>
+    <string name="family_sync_problem_family_exists">A family is already set up in this Google Drive. To add this phone to it, use Join. To start a new family instead, delete the Family Health/_Sync folder in Drive first.</string>
+    <string name="family_sync_problem_update">This family needs a newer version of the app. Update the app and try again.</string>
+    <string name="family_sync_problem_network">Google Drive couldn\'t be reached. Check the connection and try again.</string>
+    <string name="family_sync_problem_reconnect">Google Drive needs to be connected again. Use Connect Google Drive above, then try again.</string>
+    <string name="family_sync_problem_unreadable">The family file in Google Drive couldn\'t be read. Try again later.</string>
+    <string name="family_sync_problem_conflict">Another phone changed the family at the same moment. Try again.</string>
+    <string name="family_sync_problem_other">Something went wrong and nothing was changed. Try again.</string>
+
+    <!-- A document captured on another phone: its file has to come from Drive (the page images never do) -->
+    <string name="doc_original_downloading">Downloading the original from Google Drive…</string>
+    <string name="doc_original_waiting">Waiting for the other phone to upload this document.</string>
+    <string name="doc_original_retry">Try again</string>
+    <string name="doc_original_problem_signin">Google Drive needs to be connected again. Use Connect Google Drive in Settings, then try again.</string>
+    <string name="doc_original_problem_network">Google Drive couldn\'t be reached. Check the connection and try again.</string>
+    <string name="doc_original_problem_drive">Google Drive couldn\'t give this document. Try again later.</string>
+    <string name="doc_original_problem_unverified">The downloaded file didn\'t match the document, so it wasn\'t kept. Try again later.</string>
+    <string name="doc_original_problem_storage">The document couldn\'t be saved on this phone. Check the free space and try again.</string>
+    <string name="doc_original_share_unavailable">Open the document first so it downloads to this phone, then share it.</string>
+    <string name="doc_pages_other_phone">Page images are on the other phone. Open the original to view it.</string>
+</resources>

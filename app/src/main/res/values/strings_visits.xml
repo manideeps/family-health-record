@@ -1,0 +1,125 @@
+<resources>
+    <!-- Visits strings (slice 6): Next visit and the visit summary chart. -->
+    <string name="visits_title">Next visit</string>
+    <string name="visits_subtitle_default">Prepare tests, documents and questions</string>
+    <string name="visits_back">Back</string>
+
+    <string name="visits_choose_person">Choose a family member before preparing a visit.</string>
+    <string name="visits_no_visit">No visit scheduled. Add an appointment to prepare tests, documents and reminders.</string>
+    <string name="visits_add_appointment">Add appointment</string>
+
+    <string name="visits_from_visit">From the visit on %1$s</string>
+    <string name="visits_approximate">Approximate date</string>
+    <string name="visits_set_exact">Set exact date</string>
+    <string name="visits_reschedule">Reschedule</string>
+
+    <string name="visits_standing_one">1 monitoring test due for this visit</string>
+    <string name="visits_standing_many">%1$d monitoring tests due for this visit</string>
+    <string name="visits_standing_body">Your doctor may want these checked regularly. Add them to this visit\'s preparations when you are ready.</string>
+    <string name="visits_standing_add_one">Add due monitoring test</string>
+    <string name="visits_standing_add_many">Add due monitoring tests</string>
+    <string name="visits_standing_done_one">Monitoring test added to this visit</string>
+    <string name="visits_standing_done_many">%1$d monitoring tests added to this visit</string>
+
+    <string name="visits_doctor_one">1 usual test saved for %1$s</string>
+    <string name="visits_doctor_many">%1$d usual tests saved for %2$s</string>
+    <string name="visits_doctor_fallback">this doctor</string>
+    <string name="visits_doctor_body">These come from your directory defaults. Add them only when you want them on this visit.</string>
+    <string name="visits_doctor_add_one">Add doctor\'s usual test</string>
+    <string name="visits_doctor_add_many">Add doctor\'s usual tests</string>
+    <string name="visits_doctor_done_one">Usual test added to this visit</string>
+    <string name="visits_doctor_done_many">%1$d usual tests added to this visit</string>
+
+    <string name="visits_panel_title">Panel suggestion · %1$s</string>
+    <string name="visits_panel_body">%1$s. Booking the panel may be simpler than separate parts. Add it only if that matches what your doctor wants.</string>
+    <string name="visits_panel_add">Add %1$s panel</string>
+    <string name="visits_panel_done">%1$s panel added to this visit</string>
+
+    <string name="visits_section_tests">Tests to have ready</string>
+    <string name="visits_ready_all">Ready for visit</string>
+    <string name="visits_ready_of">%1$d of %2$d ready</string>
+    <string name="visits_ready_skipped">%1$d skipped</string>
+    <string name="visits_no_preparations">No preparations listed. Tests and documents from the confirmed visit plan will appear here.</string>
+
+    <string name="visits_status_pending">Pending</string>
+    <string name="visits_status_booked">Booked</string>
+    <string name="visits_status_done">Done</string>
+    <string name="visits_status_skipped">Skipped</string>
+    <string name="visits_meta_booked">Booked for %1$s</string>
+    <string name="visits_meta_fasting">Fasting needed</string>
+    <string name="visits_meta_turnaround">%1$d-day turnaround</string>
+    <string name="visits_meta_reason">Reason: %1$s</string>
+    <string name="visits_prep_book">Book</string>
+    <string name="visits_prep_more">More preparation actions</string>
+    <string name="visits_prep_mark_done">Mark done</string>
+    <string name="visits_prep_skip">Skip</string>
+    <string name="visits_prep_reopen">Reopen as pending</string>
+    <string name="visits_prep_change_booking">Change booking date</string>
+    <string name="visits_marked_done">Marked done</string>
+    <string name="visits_marked_pending">Reopened as pending</string>
+    <string name="visits_marked_skipped">Marked skipped</string>
+    <string name="visits_marked_booked">Marked booked for %1$s</string>
+
+    <string name="visits_section_reminders">Reminders</string>
+    <string name="visits_no_reminders">No reminders due. Reminder dates appear here when this visit needs preparation.</string>
+
+    <string name="visits_section_questions">Questions for the visit</string>
+    <string name="visits_questions_hint">Keep questions separate from visit notes so they can be checked off at the appointment.</string>
+    <string name="visits_question_add">Add a question</string>
+    <string name="visits_question_edit_title">Edit question</string>
+    <string name="visits_question_edit">Edit</string>
+    <string name="visits_question_remove">Remove</string>
+    <string name="visits_question_label">Question to ask</string>
+    <string name="visits_question_added">Question added</string>
+    <string name="visits_question_updated">Question updated</string>
+    <string name="visits_question_removed">Question removed</string>
+
+    <string name="visits_footer_same">Same as last</string>
+    <string name="visits_footer_summary">Visit summary</string>
+    <string name="visits_footer_summary_need">Add a visit first to see its summary.</string>
+
+    <string name="visits_sheet_exact_title">Set exact date</string>
+    <string name="visits_sheet_reschedule_title">Reschedule visit</string>
+    <string name="visits_sheet_book_title">Book preparation</string>
+    <string name="visits_sheet_skip_title">Skip preparation</string>
+    <string name="visits_date_label">Date (YYYY-MM-DD)</string>
+    <string name="visits_date_approximate">Date is approximate</string>
+    <string name="visits_skip_label">Reason for skipping</string>
+    <string name="visits_save">Save</string>
+    <string name="visits_saving">Saving…</string>
+    <string name="visits_cancel">Cancel</string>
+    <string name="visits_exact_saved">Exact visit date saved</string>
+    <string name="visits_rescheduled">Visit rescheduled</string>
+
+    <string name="visits_copy_title">Copy previous preparations?</string>
+    <string name="visits_copy_body">This copies preparations from the previous visit for %1$s. If the doctor is known, it uses the same doctor. Copied items are new pending items and duplicates are avoided.</string>
+    <string name="visits_copy_confirm">Copy preparations</string>
+    <string name="visits_copy_none">No new preparations to copy</string>
+    <plurals name="visits_copy_done">
+        <item quantity="one">%1$d preparation copied</item>
+        <item quantity="other">%1$d preparations copied</item>
+    </plurals>
+
+    <string name="visits_error_date">Enter a valid date as YYYY-MM-DD.</string>
+    <string name="visits_error_booked_date">Enter the booked date as YYYY-MM-DD.</string>
+    <string name="visits_error_question">Enter a question before saving.</string>
+    <string name="visits_error_skip_reason">Explain why this preparation is being skipped.</string>
+    <string name="visits_error_appointment_gone">This appointment is no longer available.</string>
+    <string name="visits_error_preparation_gone">This preparation is no longer available.</string>
+    <string name="visits_error_save">Could not save this change. Please try again.</string>
+    <string name="visits_error_copy">Could not copy preparations.</string>
+
+    <string name="visits_chart_description">%1$s trend, %2$d readings, latest %3$s %4$s on %5$s</string>
+    <string name="visits_chart_description_marked">%1$s trend, %2$d readings, latest %3$s %4$s on %5$s, with medication changes marked</string>
+
+    <!-- Add appointment sheet -->
+    <string name="visits_appointment_title">Add appointment</string>
+    <string name="visits_appointment_hint">Add the date and the tests or documents a clinician asked you to have ready.</string>
+    <string name="visits_appointment_date">Date · YYYY-MM-DD</string>
+    <string name="visits_appointment_preparations">One test or item per line</string>
+    <string name="visits_appointment_notes">Notes, if any</string>
+    <string name="visits_appointment_save">Save appointment</string>
+    <string name="visits_appointment_cancel">Cancel</string>
+    <string name="visits_appointment_no_person">Choose a person first.</string>
+    <string name="visits_appointment_bad_date">Use a valid appointment date.</string>
+</resources>

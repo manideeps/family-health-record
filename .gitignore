@@ -1,0 +1,27 @@
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+*.iml
+*.jks
+*.keystore
+.DS_Store
+captures/
+*.hprof
+
+# Local credentials and device/runtime state
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.pem
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Raw WHO spreadsheets downloaded by tools/import_who_tables.py
+reference-source/

@@ -1,0 +1,147 @@
+<resources>
+    <!-- Family tab and person hub (slice 8): the Family list, the hub, the emergency card, the person editor, the visit summary. -->
+
+    <!-- Family tab -->
+    <string name="family_empty">No one is added yet. Use Add person to start; records stay private on this device.</string>
+    <string name="family_household_header">Your household</string>
+    <string name="family_lab_banner">%1$s: %2$s</string>
+    <string name="family_lab_banner_dismiss">Dismiss</string>
+    <string name="family_born">Born %1$s</string>
+    <string name="family_blood_group">Blood group %1$s</string>
+    <string name="family_child_record">Child record</string>
+    <plurals name="family_age_years">
+        <item quantity="one">%1$d year</item>
+        <item quantity="other">%1$d years</item>
+    </plurals>
+    <plurals name="family_age_months">
+        <item quantity="one">%1$d month</item>
+        <item quantity="other">%1$d months</item>
+    </plurals>
+    <plurals name="family_age_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+
+    <!-- Choose a person for Capture when the household has nobody to pick yet -->
+    <string name="family_capture_title">Choose a person</string>
+    <string name="family_capture_hint">Documents belong to a person. Pick whose record this is.</string>
+    <string name="family_capture_empty">Documents belong to a person. Add a person first, then capture the record.</string>
+    <string name="family_capture_close">Close</string>
+
+    <!-- Person hub -->
+    <string name="hub_age_unknown">Age not recorded</string>
+    <string name="hub_allergies">Allergies</string>
+    <string name="hub_allergies_none">Not recorded</string>
+    <string name="hub_conditions">Active conditions</string>
+    <string name="hub_conditions_none">None recorded</string>
+    <string name="hub_allergy_badge">%1$s · %2$s</string>
+    <string name="hub_allergy_reaction">Reaction: %1$s</string>
+    <string name="hub_severity_mild">mild</string>
+    <string name="hub_severity_moderate">moderate</string>
+    <string name="hub_severity_severe">severe</string>
+    <string name="hub_emergency">Emergency card</string>
+    <string name="hub_emergency_meta">Key details for urgent care</string>
+    <string name="hub_profile">Allergies &amp; conditions</string>
+    <string name="hub_profile_meta">Allergies, active conditions and history</string>
+    <string name="hub_summary">Summary for the doctor</string>
+    <string name="hub_summary_meta">A one-page summary to share with a clinician</string>
+    <string name="hub_diary">Diary</string>
+    <string name="hub_diary_meta">Symptoms and side effects</string>
+    <string name="hub_fever">Fever diary</string>
+    <string name="hub_fever_meta">Temperatures and medicine during illness</string>
+    <string name="hub_edit">Edit person</string>
+    <string name="hub_edit_meta">Name, birth date, household role and units</string>
+    <string name="hub_missing">This person is no longer in the household.</string>
+
+    <!-- Emergency card -->
+    <string name="emergency_title">Emergency card</string>
+    <string name="emergency_subtitle">Keep this concise and current</string>
+    <string name="emergency_choose_person">Select a family member first to see their emergency information.</string>
+    <string name="emergency_share">Share image</string>
+    <string name="emergency_large_text">Large text</string>
+    <string name="emergency_normal_text">Normal text</string>
+    <string name="emergency_edit">Edit card</string>
+    <string name="emergency_manage_hint">Allergies and conditions come from the person\'s profile: Family, then the person, then Allergies &amp; conditions.</string>
+    <string name="emergency_open_profile">Open allergies and conditions</string>
+    <string name="emergency_allergies">Allergies</string>
+    <string name="emergency_allergies_none">Allergies not recorded</string>
+    <string name="emergency_conditions">Active conditions</string>
+    <string name="emergency_medicines">Current medicines</string>
+    <string name="emergency_doctors">Doctors</string>
+    <string name="emergency_insurance">Insurance</string>
+    <string name="emergency_contacts">Emergency contacts</string>
+    <string name="emergency_notes">Notes</string>
+    <string name="emergency_editor_title">Edit emergency card</string>
+    <string name="emergency_editor_blood">Show blood group</string>
+    <string name="emergency_editor_provider">Insurance provider</string>
+    <string name="emergency_editor_number">Policy number</string>
+    <string name="emergency_editor_notes">Extra notes</string>
+    <string name="emergency_editor_contacts">Emergency contacts</string>
+    <string name="emergency_editor_contact_name">Name</string>
+    <string name="emergency_editor_contact_phone">Phone</string>
+    <string name="emergency_editor_contact_relationship">Relationship</string>
+    <string name="emergency_editor_add_contact">Add contact</string>
+    <string name="emergency_editor_save">Save</string>
+    <string name="emergency_editor_saving">Saving…</string>
+    <string name="emergency_editor_cancel">Cancel</string>
+    <string name="emergency_editor_error">Could not save emergency card.</string>
+
+    <!-- Person editor -->
+    <string name="person_editor_title_add">Add person</string>
+    <string name="person_editor_title_edit">Edit person</string>
+    <string name="person_editor_name">Name</string>
+    <string name="person_editor_dob">Date of birth · YYYY-MM-DD</string>
+    <string name="person_editor_blood">Blood group, if known</string>
+    <string name="person_editor_sex">Sex</string>
+    <string name="person_editor_sex_female">Female</string>
+    <string name="person_editor_sex_male">Male</string>
+    <string name="person_editor_sex_other">Other</string>
+    <string name="person_editor_not_recorded">Not recorded</string>
+    <string name="person_editor_household">In this household</string>
+    <string name="person_editor_rel_self">Self</string>
+    <string name="person_editor_rel_spouse">Spouse</string>
+    <string name="person_editor_rel_parent">Parent</string>
+    <string name="person_editor_rel_child">Child</string>
+    <string name="person_editor_rel_sibling">Sibling</string>
+    <string name="person_editor_rel_other">Other</string>
+    <string name="person_editor_related">Related to</string>
+    <string name="person_editor_child">Child record</string>
+    <string name="person_editor_units">Units</string>
+    <string name="person_editor_temperature">Temperature</string>
+    <string name="person_editor_weight">Weight</string>
+    <string name="person_editor_height">Height</string>
+    <string name="person_editor_growth">Growth measurement</string>
+    <string name="person_editor_posture">Length vs height for WHO charts</string>
+    <string name="person_editor_posture_auto">Auto</string>
+    <string name="person_editor_posture_length">Length</string>
+    <string name="person_editor_posture_height">Height</string>
+    <string name="person_editor_save">Save</string>
+    <string name="person_editor_saving">Saving…</string>
+    <string name="person_editor_cancel">Cancel</string>
+    <string name="person_editor_remove">Remove person</string>
+    <string name="person_editor_remove_title">Remove this person?</string>
+    <string name="person_editor_remove_message">Remove %1$s from this household? Their records stay on this phone until you delete everything.</string>
+    <string name="person_editor_name_needed">Enter a name to save.</string>
+    <string name="person_editor_error">Could not save this person.</string>
+    <string name="person_editor_saved">Person saved</string>
+    <string name="person_editor_removed">Person removed</string>
+
+    <!-- Visit summary -->
+    <string name="visit_summary_title">Visit summary</string>
+    <string name="visit_summary_dob">Date of birth %1$s</string>
+    <string name="visit_summary_appointment">Appointment %1$s</string>
+    <string name="visit_summary_doctor">Doctor: %1$s</string>
+    <string name="visit_summary_large_text">Large text for the visit</string>
+    <string name="visit_summary_pdf">Share PDF summary</string>
+    <string name="visit_summary_pdf_busy">Preparing PDF…</string>
+    <string name="visit_summary_drive">Save PDF to Drive</string>
+    <string name="visit_summary_drive_busy">Saving to Drive…</string>
+    <string name="visit_summary_drive_hint">Connect Google Drive in Settings to save summaries under Person/Year/Summaries.</string>
+    <string name="visit_summary_drive_saved">Saved to Drive at %1$s</string>
+    <string name="visit_summary_pdf_error">Couldn\'t prepare or open the PDF. Your saved records are unchanged.</string>
+    <string name="visit_summary_drive_error">Couldn\'t save this summary to Drive. Your saved records are unchanged.</string>
+    <string name="visit_summary_charts_title">Lab trends</string>
+    <string name="visit_summary_charts_hint">Mini charts for this doctor\'s usual tests and listed preparations. Dashed lines show medication changes from your plan history.</string>
+    <string name="visit_summary_not_recorded">Not recorded</string>
+    <string name="visit_summary_unavailable">Choose a person or an available appointment to view their records.</string>
+</resources>

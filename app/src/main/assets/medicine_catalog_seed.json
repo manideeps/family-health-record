@@ -1,0 +1,53 @@
+{
+  "version": "1",
+  "entries": [
+    {
+      "brand": "Dolo 650",
+      "salts": ["paracetamol"],
+      "manufacturer": "Micro Labs",
+      "source": "https://www.1mg.com/drugs/dolo-650-mg-74467"
+    },
+    {
+      "brand": "Calpol",
+      "salts": ["paracetamol"],
+      "manufacturer": "GSK",
+      "source": "https://india-pharma.gsk.com/media/6355/calpol-tablets-oral-suspension-and-paediatric-drops.pdf"
+    },
+    {
+      "brand": "Combiflam",
+      "salts": ["ibuprofen", "paracetamol"],
+      "manufacturer": "Sanofi",
+      "source": "https://www.sanofi.com/assets/countries/india/docs/consumer-healthcare/for-healthcare-professionals/products-information/Combiflam-Tablets-API---Jan-2026.pdf"
+    },
+    {
+      "brand": "Saaz",
+      "salts": ["sulfasalazine"],
+      "manufacturer": "Ipca",
+      "source": "https://www.apollopharmacy.in/otc/saaz-500mg-tablet"
+    },
+    {
+      "brand": "HCQS",
+      "salts": ["hydroxychloroquine"],
+      "manufacturer": "Ipca",
+      "source": "https://www.ndf.gov.sg/about-drugs/product-information/sin16632p/"
+    },
+    {
+      "brand": "Wysolone",
+      "salts": ["prednisolone"],
+      "manufacturer": "Pfizer",
+      "source": "https://labeling.pfizer.com/ShowLabeling.aspx?id=14803"
+    },
+    {
+      "brand": "Taxim-O",
+      "salts": ["cefixime"],
+      "manufacturer": "Alkem",
+      "source": "https://www.alkemlabs.com/pdf/adverse/Taxim-O%20200%20&%20400mg%20Tablet.pdf"
+    },
+    {
+      "brand": "Cetzine",
+      "salts": ["cetirizine"],
+      "manufacturer": "Dr Reddy's",
+      "source": "https://www.1mg.com/drugs/cetzine-tablet-640732"
+    }
+  ]
+}

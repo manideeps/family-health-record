@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Review: second-read differences and "Show on page" (spec 6.3). -->
+    <string name="review_badge_second_read_differs">Second read differs</string>
+    <string name="review_show_on_page">Show on page</string>
+    <string name="review_whole_page_highlight_description">Where this row is on the page</string>
+</resources>

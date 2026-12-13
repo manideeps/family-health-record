@@ -1,0 +1,163 @@
+<resources>
+    <!-- Settings (slice 8): one screen, eight sections reached from the top-bar gear. The two Lab alias strings live in strings.xml. -->
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_intro">Your records stay on this phone. Set up backup and document reading here; the app works offline without them.</string>
+    <string name="settings_unavailable">Not available until the device integration is ready.</string>
+    <string name="settings_unavailable_preview">Not available in the sample preview. Exit the preview to use this.</string>
+
+    <!-- Section headers (shown uppercase) -->
+    <string name="settings_section_ai">AI document reading</string>
+    <string name="settings_section_backup">Backup &amp; Drive</string>
+    <string name="settings_section_reminders">Reminders</string>
+    <string name="settings_section_privacy">Privacy</string>
+    <string name="settings_section_display">Display</string>
+    <string name="settings_section_records">Records</string>
+    <string name="settings_section_sample">Sample preview</string>
+    <string name="settings_section_danger">Danger zone</string>
+
+    <!-- Records -->
+    <string name="settings_change_history">Change history</string>
+    <string name="settings_change_history_meta">See who changed household records and when. Read-only; viewing never edits your data.</string>
+
+    <!-- AI document reading (Claude, Gemini) -->
+    <string name="settings_ai_provider_claude">Claude (recommended)</string>
+    <string name="settings_ai_provider_gemini">Gemini</string>
+    <string name="settings_claude_intro">Uses an API key from the Claude Console (platform.claude.com). On a Claude Max plan, claim the monthly API credits in claude.ai → Settings → Billing first. Anthropic does not use API data for training by default.</string>
+    <string name="settings_claude_privacy">Medical documents are sent to Anthropic only when you ask for a document to be read.</string>
+    <string name="settings_claude_key_label_new">Claude API key</string>
+    <string name="settings_claude_key_hint">Claude API keys start with sk-ant-.</string>
+    <string name="settings_claude_status_checking">Checking the key with Anthropic…</string>
+    <string name="settings_claude_status_bad_model">Use a Claude Haiku, Sonnet or Opus model id, for example claude-haiku-5-5.</string>
+    <string name="settings_claude_status_verified">Key accepted by Anthropic. Reading is ready; you review every result.</string>
+    <string name="settings_ai_badge_saved">API key saved</string>
+    <string name="settings_ai_badge_none">Not set up</string>
+    <string name="settings_ai_intro_saved">API key saved securely on this phone.</string>
+    <string name="settings_ai_intro_none">Add a Google AI Studio Gemini Developer API key. Agent Platform and Vertex keys are rejected here.</string>
+    <string name="settings_ai_key_label_replace">Replace API key</string>
+    <string name="settings_ai_key_label_new">Gemini API key</string>
+    <string name="settings_ai_paid">I have enabled paid billing for this key. Medical documents will be sent to Google Gemini only when I request extraction.</string>
+    <string name="settings_ai_printed_model">Printed-document model</string>
+    <string name="settings_ai_handwritten_model">Handwritten-document model</string>
+    <string name="settings_ai_second_opinion">Run a second cheap read for handwritten pages and show disagreements in review.</string>
+    <string name="settings_ai_spend">Estimated AI spend this month: %1$s</string>
+    <string name="settings_ai_verify">Verify and save</string>
+    <string name="settings_ai_checking_button">Checking…</string>
+    <string name="settings_ai_reason_paid">Tick the paid billing box to continue.</string>
+    <string name="settings_ai_reason_key">Enter your API key to continue.</string>
+    <string name="settings_ai_remove">Remove API key</string>
+    <string name="settings_ai_status_checking">Checking key with a small text request…</string>
+    <string name="settings_ai_status_enter_key">Enter an API key</string>
+    <string name="settings_ai_status_verified">Key verified. Extraction is ready; you review every result.</string>
+    <string name="settings_ai_status_removed">API key removed</string>
+
+    <!-- Backup and Drive -->
+    <string name="settings_drive_title">Google Drive</string>
+    <string name="settings_drive_connected">Connected</string>
+    <string name="settings_drive_not_connected">Not connected</string>
+    <string name="settings_drive_connect">Connect Google Drive</string>
+    <string name="settings_drive_upload">Upload pending documents</string>
+    <string name="settings_drive_note">Drive requires Google OAuth setup for this app. Files remain available offline while disconnected.</string>
+
+    <!-- Two-phone sync bundle -->
+    <string name="settings_sync_title">Two-phone sync (offline)</string>
+    <string name="settings_sync_intro">Export an encrypted changelog bundle from this phone and import it on another family device. Document files are not included; sync structured records only. Drive auto-sync is not wired on this build.</string>
+    <plurals name="settings_sync_dual_edit">
+        <item quantity="one">%1$d change was edited on both phones within the same minute. Review affected records in the app.</item>
+        <item quantity="other">%1$d changes were edited on both phones within the same minute. Review affected records in the app.</item>
+    </plurals>
+    <string name="settings_sync_dual_edit_badge">Needs a look</string>
+    <string name="settings_sync_dismiss">Dismiss notices</string>
+    <string name="settings_sync_dismissed">Dual-edit notices cleared.</string>
+    <string name="settings_sync_passphrase_label">Bundle passphrase · at least 12 characters</string>
+    <string name="settings_sync_export">Export sync bundle</string>
+    <string name="settings_sync_working">Working…</string>
+    <string name="settings_sync_trusted">I confirm this bundle came from a trusted family phone and I reviewed what it may change.</string>
+    <string name="settings_sync_import">Import sync bundle</string>
+    <string name="settings_sync_reason_passphrase">Enter your family passphrase (at least 12 characters) first.</string>
+    <string name="settings_sync_reason_trusted">Confirm the bundle is from a trusted family phone first.</string>
+    <string name="settings_sync_building">Building encrypted sync bundle…</string>
+    <string name="settings_sync_exported">Exported %1$d change(s) (%2$d–%3$d). Choose where to send the bundle.</string>
+    <string name="settings_sync_nothing_new">Nothing new to export since the last bundle.</string>
+    <string name="settings_sync_export_failed">Export failed. Check your passphrase and try again.</string>
+    <string name="settings_sync_import_cancelled">Import cancelled.</string>
+    <string name="settings_sync_applying">Applying imported changes…</string>
+    <string name="settings_sync_imported_from">Imported from %1$s: %2$d applied</string>
+    <string name="settings_sync_kept_local">, %1$d kept local</string>
+    <string name="settings_sync_skipped">, %1$d skipped</string>
+    <string name="settings_sync_import_dual_edit">. %1$d dual-edit notice(s).</string>
+    <string name="settings_sync_newer_schema">This bundle is from a newer app version. Update the app on this phone first.</string>
+    <string name="settings_sync_own_bundle">This bundle was exported by this phone, so there is nothing to import.</string>
+    <string name="settings_sync_parked">, %1$d waiting for earlier changes</string>
+    <string name="settings_sync_import_failed">Import failed. Check the file, passphrase, and bundle format.</string>
+
+    <!-- Reminders -->
+    <string name="settings_reminders_intro">Dose, vaccine and visit reminders need notifications, and exact timing needs the alarm permission.</string>
+    <string name="settings_reminders_notifications">Enable notifications</string>
+    <string name="settings_reminders_exact">Allow exact reminders</string>
+    <string name="settings_reminders_notifications_on">Notifications enabled</string>
+    <string name="settings_reminders_notifications_off">Notifications are off. You can enable them in Android settings.</string>
+    <string name="settings_reminders_exact_already">Exact reminders are already allowed.</string>
+    <string name="settings_reminders_people_title">Remind me on this phone for</string>
+    <string name="settings_reminders_people_intro">Choose whose dose, vaccine, stock and visit reminders should alarm on this device. Other phones can choose differently.</string>
+    <string name="settings_reminders_person_on">Reminders enabled on this phone</string>
+    <string name="settings_reminders_person_off">Reminders muted on this phone</string>
+    <string name="settings_reminders_person_enabled_status">Reminders enabled for %1$s on this phone</string>
+    <string name="settings_reminders_person_muted_status">Reminders muted for %1$s on this phone</string>
+    <string name="settings_reminders_person_failed">Could not save reminder preference.</string>
+
+    <!-- Privacy -->
+    <string name="settings_lock_title">App lock</string>
+    <string name="settings_lock_meta">Use the phone\'s biometric or screen lock</string>
+    <string name="settings_export">Export all records (ZIP)</string>
+    <string name="settings_export_drive">Upload export to Drive _Exports</string>
+    <string name="settings_export_note">ZIP export includes FHIR-like JSON, named CSVs and originals. Drive upload runs only when Drive is already connected; it writes to Family Health/_Exports/&lt;date&gt;/.</string>
+    <string name="settings_privacy_note">No analytics or medical image uploads to crash-reporting services. Device backups are disabled; export your records regularly.</string>
+
+    <!-- Display -->
+    <string name="settings_theme_title">Appearance</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_system">Match phone</string>
+    <string name="settings_theme_note">Saved on this phone only. Widgets follow your phone\'s own day or night setting, so Dark in the app does not darken widgets while the phone is in day mode.</string>
+    <string name="settings_large_text_title">Doctor-friendly large text</string>
+    <string name="settings_large_text_on">Large text on: vaccines, vitals, medicines, review and visit screens use larger type</string>
+    <string name="settings_large_text_off">Large text off: uses the default compact layout</string>
+    <string name="settings_large_text_note">Scales headings and clinical labels to about 130% for easier reading in clinics. Does not change your phone\'s system font size.</string>
+    <string name="settings_large_text_enabled_status">Large text enabled</string>
+    <string name="settings_large_text_disabled_status">Large text disabled</string>
+    <string name="settings_large_text_failed">Could not save large text setting.</string>
+
+    <!-- DAS28 -->
+    <string name="settings_das28_title">DAS28 score (optional)</string>
+    <string name="settings_das28_on">DAS28 enabled: joint counts and previews appear in the diary</string>
+    <string name="settings_das28_off">DAS28 disabled: hidden until you enable it</string>
+    <string name="settings_das28_note">When enabled, the RA diary can record tender and swollen joint counts and preview DAS28 using your recorded CRP or ESR. Verify the formulas with your rheumatologist before turning this on.</string>
+    <string name="settings_das28_dialog_title">Enable DAS28?</string>
+    <string name="settings_das28_dialog_body">DAS28 uses joint counts you enter and CRP or ESR from verified lab results. Formulas vary by practice — confirm them with your rheumatologist before relying on this score.</string>
+    <string name="settings_das28_confirm_label">I confirmed these formulas with my rheumatologist</string>
+    <string name="settings_das28_enable">Enable</string>
+    <string name="settings_das28_cancel">Cancel</string>
+    <string name="settings_das28_enabled_status">DAS28 enabled</string>
+    <string name="settings_das28_disabled_status">DAS28 disabled</string>
+    <string name="settings_das28_failed_disable">Could not save DAS28 setting.</string>
+    <string name="settings_das28_failed_enable">Could not enable DAS28.</string>
+
+    <!-- Sample preview -->
+    <string name="settings_sample_intro">Look around a fictional family held in temporary memory. Your own records are not touched, and capture and AI calls stay off.</string>
+    <string name="settings_sample_active">Design preview uses fictional sample data in temporary memory.</string>
+    <string name="settings_sample_enter">View sample design preview</string>
+    <string name="settings_sample_exit">Exit sample preview</string>
+
+    <!-- Danger zone -->
+    <string name="settings_delete_open">Delete all records…</string>
+    <string name="settings_delete_sheet_title">Delete everything?</string>
+    <string name="settings_delete_type">Type %1$s to confirm.</string>
+    <string name="settings_delete_phrase_label">Family name</string>
+    <string name="settings_delete_acknowledge">I understand this permanently deletes local records</string>
+    <string name="settings_delete_drive">Also trash the Family Health folder on Drive</string>
+    <string name="settings_delete_confirm">Delete everything</string>
+    <string name="settings_delete_busy">Deleting…</string>
+    <string name="settings_delete_cancel">Cancel</string>
+    <string name="settings_delete_failed">Delete everything failed</string>
+</resources>

@@ -1,0 +1,21 @@
+{
+  "version": "acvip-appendix-c-2026-01",
+  "label": "IAP ACVIP reference (Appendix C seed)",
+  "verifyPrompt": "Verify this reference against your paediatrician and the child's vaccination card before relying on due dates.",
+  "entries": [
+    { "code": "BCG", "displayName": "BCG", "doseNumber": 1, "dueAgeDays": 0, "dueAgeDaysMax": 30, "ageLabel": "Birth", "aliases": ["bcg"] },
+    { "code": "OPV", "displayName": "OPV", "doseNumber": 0, "dueAgeDays": 0, "dueAgeDaysMax": 30, "ageLabel": "Birth", "aliases": ["opv", "polio"] },
+    { "code": "HEPB", "displayName": "Hepatitis B", "doseNumber": 1, "dueAgeDays": 0, "dueAgeDaysMax": 30, "ageLabel": "Birth", "aliases": ["hep b", "hepatitisb"] },
+    { "code": "PENTA", "displayName": "Pentavalent", "doseNumber": 1, "dueAgeDays": 42, "dueAgeDaysMax": 70, "ageLabel": "6 weeks", "aliases": ["penta", "pentavalent", "pentavaccine", "easyfive"] },
+    { "code": "IPV", "displayName": "IPV", "doseNumber": 1, "dueAgeDays": 42, "dueAgeDaysMax": 70, "ageLabel": "6 weeks", "aliases": ["ipv"] },
+    { "code": "HIB", "displayName": "Hib", "doseNumber": 1, "dueAgeDays": 42, "dueAgeDaysMax": 70, "ageLabel": "6 weeks", "aliases": ["hib"] },
+    { "code": "ROTA", "displayName": "Rotavirus", "doseNumber": 1, "dueAgeDays": 42, "dueAgeDaysMax": 70, "ageLabel": "6 weeks", "aliases": ["rota", "rotavirus"] },
+    { "code": "PCV", "displayName": "PCV", "doseNumber": 1, "dueAgeDays": 42, "dueAgeDaysMax": 70, "ageLabel": "6 weeks", "aliases": ["pcv", "pneumococcal"] },
+    { "code": "PENTA", "displayName": "Pentavalent", "doseNumber": 2, "dueAgeDays": 70, "dueAgeDaysMax": 98, "ageLabel": "10 weeks", "aliases": [] },
+    { "code": "PENTA", "displayName": "Pentavalent", "doseNumber": 3, "dueAgeDays": 98, "dueAgeDaysMax": 126, "ageLabel": "14 weeks", "aliases": [] },
+    { "code": "MMR", "displayName": "MMR", "doseNumber": 1, "dueAgeDays": 274, "dueAgeDaysMax": 365, "ageLabel": "9 months", "aliases": ["mmr", "measles"] },
+    { "code": "VAR", "displayName": "Varicella", "doseNumber": 1, "dueAgeDays": 456, "dueAgeDaysMax": 548, "ageLabel": "15 months", "aliases": ["varicella", "chickenpox", "var"] },
+    { "code": "MMR", "displayName": "MMR", "doseNumber": 2, "dueAgeDays": 456, "dueAgeDaysMax": 548, "ageLabel": "15 months", "aliases": [] },
+    { "code": "MMR", "displayName": "MMR", "doseNumber": 3, "dueAgeDays": 1825, "dueAgeDaysMax": 2190, "ageLabel": "4–6 years", "aliases": [] }
+  ]
+}

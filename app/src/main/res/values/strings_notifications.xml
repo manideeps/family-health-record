@@ -1,0 +1,35 @@
+<resources>
+    <!-- Reminder notifications (DESIGN-V3 slice 9, P-5, R-6) -->
+    <string name="notification_title_dose">Medicine due</string>
+    <string name="notification_title_vaccine">Vaccine reminder</string>
+    <string name="notification_title_stock_low">Medicine stock is low</string>
+    <string name="notification_title_expiry">Medicine expiry</string>
+    <string name="notification_title_visit_tomorrow">Visit tomorrow</string>
+    <string name="notification_title_default">Health reminder</string>
+
+    <!-- %1$s person, %2$s medicine and strength: "Meera · Methotrexate 15 mg" -->
+    <string name="notification_title_person_medicine">%1$s · %2$s</string>
+    <!-- %1$s dose in words, %2$s time: "1 tablet · 8:00 pm" -->
+    <string name="notification_dose_line">%1$s · %2$s</string>
+
+    <!-- High-alert line: sentences, never colour-only (P-4, P-5) -->
+    <string name="notification_highalert_weekly">Once a week · %1$s only</string>
+    <string name="notification_highalert_days">%1$s only</string>
+    <string name="notification_highalert_daily">Every day — check this is intended</string>
+    <string name="notification_highalert_other">High-alert medicine · check the schedule</string>
+
+    <string name="notification_action_taken">Taken</string>
+    <!-- Replaces Taken on high-alert or late doses: the dose is logged inside the app, with its guard -->
+    <string name="notification_action_open">Open</string>
+    <string name="notification_action_snooze">Snooze 30 min</string>
+    <string name="notification_action_skip">Skip</string>
+    <string name="notification_action_booked">Booked</string>
+    <string name="notification_action_done">Done</string>
+    <string name="notification_action_given">Given</string>
+
+    <!-- Family group summary -->
+    <plurals name="notification_doses_summary">
+        <item quantity="one">%1$d medicine due</item>
+        <item quantity="other">%1$d medicines due</item>
+    </plurals>
+</resources>

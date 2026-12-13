@@ -1,0 +1,89 @@
+<resources>
+    <!-- Vaccines strings (slice 6). -->
+    <string name="vaccines_title">Vaccines</string>
+    <string name="vaccines_subtitle">IAP schedule reconciled against confirmed card history</string>
+    <string name="vaccines_reference">Reference %1$s · %2$s</string>
+    <string name="vaccines_add_custom">Add custom vaccine</string>
+    <string name="vaccines_card_pdf">Card PDF</string>
+    <string name="vaccines_card_pdf_error">Could not prepare the vaccination record.</string>
+    <string name="vaccines_no_person">Add a family member to record vaccines.</string>
+    <string name="vaccines_empty">No vaccine schedule recorded. Children with a date of birth get the built-in IAP list. Add flu, COVID, travel or other vaccines with Add custom vaccine.</string>
+
+    <string name="vaccines_verify_badge">Schedule not checked yet</string>
+    <string name="vaccines_verify_title">Check schedule with your paediatrician</string>
+    <string name="vaccines_verify_action">I\'ve checked with our doctor</string>
+
+    <string name="vaccines_section_due">Due and upcoming</string>
+    <string name="vaccines_section_other">Other due and upcoming</string>
+    <string name="vaccines_section_given">Given</string>
+    <string name="vaccines_section_skipped">Skipped</string>
+    <string name="vaccines_section_other_given">Other given history</string>
+
+    <string name="vaccines_dose_title">%1$s · dose %2$d</string>
+    <string name="vaccines_status_given">Given</string>
+    <string name="vaccines_status_due">Due</string>
+    <string name="vaccines_status_overdue">Overdue</string>
+    <string name="vaccines_status_skipped">Skipped</string>
+    <string name="vaccines_meta_given">Given %1$s</string>
+    <string name="vaccines_meta_due">Due %1$s</string>
+    <string name="vaccines_meta_brand">Brand: %1$s</string>
+    <string name="vaccines_meta_batch">Batch: %1$s</string>
+    <string name="vaccines_meta_site">Site: %1$s</string>
+    <string name="vaccines_meta_reason">Reason: %1$s</string>
+    <string name="vaccines_action_edit">Edit</string>
+    <string name="vaccines_action_skip">Skip</string>
+    <string name="vaccines_action_history">History</string>
+
+    <string name="vaccines_edit_skipped_reason">Skipped. Reason: %1$s</string>
+    <string name="vaccines_edit_skipped">Skipped.</string>
+    <string name="vaccines_edit_hint_restore">Restore this dose to the schedule if your doctor changed the plan.</string>
+    <string name="vaccines_edit_hint_given">Update card details from your vaccination record.</string>
+    <string name="vaccines_edit_hint_open">Adjust the due date or mark this dose as given with card details.</string>
+    <string name="vaccines_edit_mark_given">Mark as given</string>
+    <string name="vaccines_field_due_date">Due date (YYYY-MM-DD)</string>
+    <string name="vaccines_field_date_given">Date given (YYYY-MM-DD)</string>
+    <string name="vaccines_field_brand">Brand</string>
+    <string name="vaccines_field_batch">Batch</string>
+    <string name="vaccines_field_site">Site</string>
+    <string name="vaccines_field_reaction">Reaction notes (optional)</string>
+    <string name="vaccines_save_restore">Restore to schedule</string>
+    <string name="vaccines_save_details">Save details</string>
+    <string name="vaccines_save_as_given">Save as given</string>
+    <string name="vaccines_save_due">Save due date</string>
+    <string name="vaccines_saving">Saving…</string>
+    <string name="vaccines_cancel">Cancel</string>
+    <string name="vaccines_edit_error">Could not save this dose.</string>
+
+    <string name="vaccines_snack_given">Vaccine marked given</string>
+    <string name="vaccines_snack_skipped">Marked skipped</string>
+    <string name="vaccines_snack_restored">Restored to schedule</string>
+    <string name="vaccines_snack_updated">Schedule updated</string>
+    <string name="vaccines_snack_custom_given">Custom vaccine recorded as given</string>
+    <string name="vaccines_snack_custom_added">Custom vaccine added</string>
+    <string name="vaccines_snack_verified">Schedule verification saved</string>
+
+    <string name="vaccines_custom_intro">For %1$s. Use this for flu, COVID, travel or other vaccines that are not on the built-in IAP list. Matching IAP names still fill that schedule slot.</string>
+    <string name="vaccines_custom_name">Vaccine name</string>
+    <string name="vaccines_custom_dose">Dose number</string>
+    <string name="vaccines_custom_status">Status</string>
+    <string name="vaccines_custom_due">Due</string>
+    <string name="vaccines_custom_given">Already given</string>
+    <string name="vaccines_custom_save">Save vaccine</string>
+    <string name="vaccines_custom_need">Enter a vaccine name and a dose number of 1 or higher.</string>
+    <string name="vaccines_custom_error">Could not save this vaccine.</string>
+
+    <string name="vaccines_verify_sheet_title">Verify IAP schedule</string>
+    <string name="vaccines_verify_check">I checked this schedule against our paediatrician and %1$s\'s vaccination card.</string>
+    <string name="vaccines_verify_note">Doctor-specific differences (optional)</string>
+    <string name="vaccines_verify_save">Save verification</string>
+    <string name="vaccines_verify_need">Tick the box to confirm you checked the schedule.</string>
+    <string name="vaccines_verify_error">Could not save schedule verification.</string>
+
+    <string name="vaccines_skip_title">Skip dose</string>
+    <string name="vaccines_skip_body">Record why this dose is being skipped. This stays on the vaccine history for your records.</string>
+    <string name="vaccines_skip_reason">Reason for skipping</string>
+    <string name="vaccines_skip_save">Save</string>
+    <string name="vaccines_skip_need">Explain why this dose is being skipped.</string>
+    <string name="vaccines_skip_blocked">This dose can no longer be skipped.</string>
+    <string name="vaccines_skip_error">Could not skip this dose.</string>
+</resources>

@@ -1,0 +1,46 @@
+Family Health Record
+Copyright 2026 Deepak Mani
+
+The source code of this project is licensed under the Apache License, Version 2.0
+(see LICENSE). The bundled data and fonts listed below have their own terms and are
+NOT covered by that licence.
+
+THIRD-PARTY MATERIAL
+
+1. WHO Child Growth Standards
+   Files: app/src/main/assets/who/*.csv
+   These tables are derived from the WHO Child Growth Standards z-score expanded
+   tables. The source spreadsheets and their SHA-256 checksums are listed in
+   app/src/main/assets/who/sources.json.
+   Copyright World Health Organization. The data is NOT covered by the Apache
+   License. It is redistributed for non-commercial use with attribution, under
+   WHO's terms:
+     https://www.who.int/about/policies/copyright-notice
+     https://www.who.int/about/policies/publishing/copyright
+   The data has been adapted: converted from xlsx to CSV and reduced to the
+   L, M, S and -2SD, median, +2SD columns.
+   This project is not endorsed by WHO. Commercial use requires WHO's permission.
+   Citation: WHO Child Growth Standards. Geneva: World Health Organization; 2006.
+   https://www.who.int/tools/child-growth-standards/standards
+
+2. Immunization schedule
+   File: app/src/main/assets/iap_schedule.json
+   A structured restatement of dose ages, based on the Indian Academy of Pediatrics
+   (IAP) Advisory Committee on Vaccines and Immunization Practices (ACVIP)
+   recommended immunization schedule (Indian Pediatrics 2024;61:113-125). Not
+   endorsed by IAP. Verify every schedule with your paediatrician.
+
+3. Medicine catalog seed
+   File: app/src/main/assets/medicine_catalog_seed.json
+   Brand and salt facts, each with a source URL. Brand names and trademarks belong
+   to their respective owners and are used only to identify products.
+
+4. IBM Plex Sans
+   File: app/src/main/res/font/ibm_plex_sans.ttf
+   Licensed under the SIL Open Font License, Version 1.1. The licence text is in
+   docs/licenses/IBMPlexSans-OFL.txt.
+
+5. Libraries
+   Third-party libraries are declared in app/build.gradle.kts and fetched from
+   Maven repositories at build time; they are not bundled in this repository.
+   Each remains under its own licence.
