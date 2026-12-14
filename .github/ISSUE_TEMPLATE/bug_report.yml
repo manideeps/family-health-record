@@ -1,0 +1,67 @@
+name: Bug report
+description: Something in the app doesn't work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. **Please don't include any real health information**: no real names, records, lab values or photos of documents. Use Settings → Sample preview or made-up data in screenshots.
+
+        For a security problem, use private reporting instead (Security tab → Report a vulnerability).
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Tap …
+        3. See …
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Commit you built from
+      description: Run `git rev-parse --short HEAD` in your copy, or give the date you downloaded the code.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version
+      placeholder: e.g. Pixel 8, Android 16, or emulator API 36
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Records and document capture
+        - Medicines and reminders
+        - Labs and vitals
+        - Children (growth, vaccines)
+        - Visits, events, bills
+        - AI document reading
+        - Google Drive backup or sync
+        - Export
+        - Other
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Optional. Check them for personal or health information before posting.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: This report contains no real health information or personal details.
+          required: true

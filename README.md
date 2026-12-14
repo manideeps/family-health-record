@@ -1,5 +1,7 @@
 # Family Health Record
 
+[![CI](https://github.com/manideeps/family-health-record/actions/workflows/ci.yml/badge.svg)](https://github.com/manideeps/family-health-record/actions/workflows/ci.yml) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+
 An offline-first Android app that keeps a family's health records in one private vault on the phone: scanned documents, medicines and reminders, lab results, vaccines, growth charts, visits and hospital episodes. It is written in Kotlin with Jetpack Compose and Room, and everything works without an account, a server or an internet connection. AI document reading and Google Drive sync are optional and use your own keys.
 
 <p align="center"><img src="docs/screenshots/demo.gif" width="280" alt="A 45-second demo: Today, Medicines, a lab trend, the Family screen and an emergency card, then adding a prescription and opening the saved original"></p>
@@ -106,6 +108,10 @@ This is a work in progress. [docs/ACCEPTANCE.md](docs/ACCEPTANCE.md) lists what 
 ## Disclaimer
 
 This app is not a medical device and gives no medical advice. AI extractions can be wrong and always need human review. Growth charts and vaccination schedules are reference aids: check them with your doctor.
+
+## Contributing
+
+Issues and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). Never include real health information in an issue, pull request or screenshot. Report security problems privately as described in [SECURITY.md](SECURITY.md).
 
 ## Licence
 
